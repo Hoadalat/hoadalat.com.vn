@@ -13,7 +13,7 @@
 - Cụm chủ đề đầu tiên (viết theo thứ tự, đánh [x] khi xong):
   - [x] hoa-tet-da-lat-2027 – Hoa Tết Đà Lạt 2027: loại hoa, thời điểm đặt, cách chưng lâu
   - [ ] mua-hoa-da-lat-si – Mua hoa Đà Lạt sỉ: quy cách bó, đặt hàng, gửi xe
-  - [ ] nhan-hieu-hoa-da-lat – Nhãn hiệu chứng nhận "Hoa Đà Lạt" là gì, cách nhận biết
+  - [x] nhan-hieu-hoa-da-lat – Nhãn hiệu chứng nhận "Hoa Đà Lạt" là gì, cách nhận biết
   - [ ] cach-gui-hoa-da-lat-di-xa – Cách gửi hoa Đà Lạt đi xa
   - [ ] hoa-hong-da-lat – Hoa hồng Đà Lạt
   - [ ] hoa-cuc-da-lat – Hoa cúc Đà Lạt
