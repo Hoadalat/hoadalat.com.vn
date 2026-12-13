@@ -10,9 +10,28 @@
 
 ## Tối ưu từ đầu
 - Web tĩnh (Cloudflare Pages), tiêu đề ≤ 65 ký tự, mô tả 110–160, 1 H1, schema FAQPage/Article/BreadcrumbList, sitemap, og.png.
-- Cụm chủ đề đầu tiên (10–15 bài): hoa Tết 2027, mua hoa sỉ, nhãn hiệu Hoa Đà Lạt, hoa hồng, cúc, lily, lay ơn, lan hồ điệp, địa lan, cách gửi hoa đi xa, chợ hoa Hồ Thị Kỷ, chợ hoa Đầm Sen, làng hoa Thái Phiên, Vạn Thành.
+- Cụm chủ đề đầu tiên (viết theo thứ tự, đánh [x] khi xong):
+  - [ ] hoa-tet-da-lat-2027 – Hoa Tết Đà Lạt 2027: loại hoa, thời điểm đặt, cách chưng lâu
+  - [ ] mua-hoa-da-lat-si – Mua hoa Đà Lạt sỉ: quy cách bó, đặt hàng, gửi xe
+  - [ ] nhan-hieu-hoa-da-lat – Nhãn hiệu chứng nhận "Hoa Đà Lạt" là gì, cách nhận biết
+  - [ ] cach-gui-hoa-da-lat-di-xa – Cách gửi hoa Đà Lạt đi xa
+  - [ ] hoa-hong-da-lat – Hoa hồng Đà Lạt
+  - [ ] hoa-cuc-da-lat – Hoa cúc Đà Lạt
+  - [ ] hoa-lily-da-lat – Hoa lily Đà Lạt
+  - [ ] hoa-lay-on-da-lat – Hoa lay ơn Đà Lạt
+  - [ ] lan-ho-diep-lam-dong – Lan hồ điệp Lâm Đồng
+  - [ ] dia-lan-da-lat – Địa lan Đà Lạt
+  - [ ] cho-hoa-ho-thi-ky – Chợ hoa Hồ Thị Kỷ (nguồn hoa Đà Lạt ở TP.HCM)
+  - [ ] cho-hoa-dam-sen – Chợ hoa Đầm Sen
+  - [ ] lang-hoa-thai-phien – Làng hoa Thái Phiên
+  - [ ] lang-hoa-van-thanh – Làng hoa Vạn Thành
+  - [ ] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
 ## Việc chờ anh Tuấn
 - Email riêng cho dự án → tài khoản GitHub riêng → repo + Cloudflare Pages.
 - Đổi nameserver tên miền sang Cloudflare (iNET), tắt DNSSEC.
+
+## Đã làm
+- 13/12/2026: web chạy hoadalat.com.vn (Cloudflare Pages, www→root 301, Always HTTPS), Search Console đã xác minh + gửi sitemap. Lịch viết bài tự động 14:34 hằng ngày.
+- Cloudflare Hoadalat có thành viên tuangreencloud@gmail.com (quản trị) – xóa khi bàn giao web.
