@@ -5,7 +5,7 @@
 - Khách mua tiềm năng: ~201 đơn vị được cấp quyền dùng nhãn hiệu chứng nhận "Hoa Đà Lạt"; vựa ở chợ Hồ Thị Kỷ, Đầm Sen.
 
 ## Pháp lý
-- "Hoa Đà Lạt" là nhãn hiệu chứng nhận của UBND tỉnh Lâm Đồng (QĐ 31/2011/QĐ-UBND). Web là trang hướng dẫn độc lập: không tự xưng chính thức, không gắn nhãn lên sản phẩm, ghi rõ ở chân trang.
+- "Hoa Đà Lạt" là nhãn hiệu chứng nhận của UBND tỉnh Lâm Đồng (QĐ 31/2011/QĐ-UBND). Web là trang hướng dẫn độc lập: không tự xưng chính thức, không gắn nhãn lên sản phẩm, chân trang chỉ ghi "trang hướng dẫn độc lập về hoa Đà Lạt, không bán hàng trực tiếp" (anh Tuấn yêu cầu bỏ câu "không phải trang của cơ quan quản lý nhãn hiệu…").
 - Không bịa giá; giá hoa biến động mạnh – chỉ ghi giá có nguồn, kèm tháng/năm.
 
 ## Tối ưu từ đầu
