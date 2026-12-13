@@ -41,3 +41,4 @@
 - Cloudflare Hoadalat có thành viên tuangreencloud@gmail.com (quản trị) – xóa khi bàn giao web.
 - Cách viết bài: tạo tools/gen_<ten>.py theo mẫu tools/gen_hoatet2027.py (dùng tools/article.py: build_article, refresh_sitemap, check_links). Trang chủ: sửa sites/hoadalat.json mục bai-viet, build ra /tmp rồi chỉ copy index.html sang site/.
 - Anh Tuấn yêu cầu (13/12/2026): KHÔNG viết, không nhắc chủ đề nhãn hiệu chứng nhận "Hoa Đà Lạt" trên web (không bài riêng, không câu hỏi đáp, không mẹo kiểm tra nhãn).
+- Bản tiếng Anh (chốt 13/12/2026): CHƯA làm. Khi có ~20–30 bài tiếng Việt và có lượt xem Google (2–3 tháng), chỉ làm 3–5 trang tiếng Anh nhắm khách mua sỉ/nhập khẩu (Da Lat flower wholesalers, cut flowers by season, packing & shipping). Khách du lịch nước ngoài đã có LaDo Travel (en/ko).
