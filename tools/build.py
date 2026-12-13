@@ -258,7 +258,7 @@ def build_page(site, code):
     ld = json.dumps({"@context":"https://schema.org","@graph":graph}, ensure_ascii=False).replace("</", "<\\/")
     pri = th.get("primary","#1d3a2c"); acc = th.get("accent","#f2b632")
     icon = ("data:image/svg+xml," + ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='8' fill='%s'/>"
-            "<path d='M20 6 L30 22 H25 L32 34 H8 L15 22 H10Z' fill='%s'/></svg>" % (pri, acc)).replace("#","%23").replace("<","%3C").replace(">","%3E"))
+            "<g fill='%s'><circle cx='20' cy='11' r='6'/><circle cx='28.5' cy='17' r='6'/><circle cx='25.5' cy='27' r='6'/><circle cx='14.5' cy='27' r='6'/><circle cx='11.5' cy='17' r='6'/></g><circle cx='20' cy='20' r='4.5' fill='#fff'/></svg>" % (pri, acc)).replace("#","%23").replace("<","%3C").replace(">","%3E"))
     font_q = p.get("font", site.get("font","Be Vietnam Pro")).replace(" ","+")
     locs = site.get("locales", {})
     vf = site.get("verify", {})
