@@ -89,7 +89,11 @@
        "name": "Hoa cúc",
        "tag": "Cắt cành",
        "scene": "flower",
-       "text": "Loại hoa trồng nhiều nhất: sau vụ Tết, cúc chiếm khoảng 70% diện tích ở làng hoa Thái Phiên. Nhiều màu, bền, giá dễ chịu."
+       "text": "Loại hoa trồng nhiều nhất: sau vụ Tết, cúc chiếm khoảng 70% diện tích ở làng hoa Thái Phiên. Nhiều màu, bền, giá dễ chịu.",
+       "link": {
+        "label": "Các loại cúc & cách chăm",
+        "href": "/hoa-cuc-da-lat/"
+       }
       },
       {
        "name": "Hoa hồng",
@@ -355,6 +359,12 @@
        "tag": "Mua sỉ",
        "title": "Mua hoa Đà Lạt sỉ: quy cách bó, cách đặt hàng và gửi xe",
        "text": "Những điều shop hoa cần hỏi trước khi lấy hàng từ vựa."
+      },
+      {
+       "tag": "Hoa cúc",
+       "title": "Hoa cúc Đà Lạt: các loại cúc phổ biến, cách chọn và chăm cho bền lâu",
+       "text": "Cúc lưới, cúc chùm, cúc mai cam; chọn cúc tươi qua lá; xử lý vàng lá.",
+       "href": "/hoa-cuc-da-lat/"
       },
       {
        "tag": "Hoa hồng",

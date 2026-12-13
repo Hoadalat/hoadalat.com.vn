@@ -57,7 +57,7 @@ A = dict(
         ('NC State Extension – How to Keep Cut Flowers Fresh', 'https://union.ces.ncsu.edu/2022/02/how-to-keep-cut-flowers-fresh'),
         ('Dalat Hasfarm – FAQs: care tips for cut flowers', 'https://info.dalathasfarm.com/en/faqs'),
     ],
-    related=[('Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn', '/cach-chon-hoa-tuoi-lau/'),
+    related=[('Hoa cúc Đà Lạt: các loại cúc, cách chọn và chăm', '/hoa-cuc-da-lat/'), ('Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn', '/cach-chon-hoa-tuoi-lau/'),
              ('Hoa Tết Đà Lạt 2027: chọn hoa gì, đặt khi nào, chưng sao cho lâu', '/hoa-tet-da-lat-2027/')],
 )
 
