@@ -67,7 +67,7 @@ A = dict(
         ('Mississippi State University Extension – Cut Flowers Care Guide (P4234)', 'https://extension.msstate.edu/publications/mississippi-grown-cut-flowers-care-guide'),
         ('University of Illinois Extension – cut flower care', 'https://extension.illinois.edu/media/9247/download'),
     ],
-    related=[('Hoa Tết Đà Lạt 2027: chọn hoa gì, đặt khi nào, chưng sao cho lâu', '/hoa-tet-da-lat-2027/'),
+    related=[('Hoa hồng Đà Lạt: cách chọn, chăm sóc, lưu ý', '/hoa-hong-da-lat/'), ('Hoa Tết Đà Lạt 2027: chọn hoa gì, đặt khi nào, chưng sao cho lâu', '/hoa-tet-da-lat-2027/'),
              ('Trang chủ: các loại hoa Đà Lạt', '/')],
 )
 

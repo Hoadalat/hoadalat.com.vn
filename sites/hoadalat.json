@@ -95,7 +95,11 @@
        "name": "Hoa hồng",
        "tag": "Cắt cành",
        "scene": "flower",
-       "text": "Hồng Đà Lạt có rất nhiều màu, là mặt hàng chính của các chợ hoa TP.HCM. Giá lên xuống mạnh theo dịp lễ."
+       "text": "Hồng Đà Lạt có rất nhiều màu, là mặt hàng chính của các chợ hoa TP.HCM. Giá lên xuống mạnh theo dịp lễ.",
+       "link": {
+        "label": "Cách chọn & chăm hoa hồng",
+        "href": "/hoa-hong-da-lat/"
+       }
       },
       {
        "name": "Hoa lily (ly)",
@@ -353,9 +357,10 @@
        "text": "Những điều shop hoa cần hỏi trước khi lấy hàng từ vựa."
       },
       {
-       "tag": "Từng loại hoa",
-       "title": "Hoa hồng Đà Lạt: các màu phổ biến và cách giữ tươi",
-       "text": "Hướng dẫn riêng cho loại hoa được mua nhiều nhất."
+       "tag": "Hoa hồng",
+       "title": "Hoa hồng Đà Lạt: cách chọn, chăm sóc và những lưu ý để hồng tươi lâu",
+       "text": "Chọn bó hồng tươi, cắt gốc trong nước, tỉa cánh bảo vệ, cứu hồng bị gục cổ.",
+       "href": "/hoa-hong-da-lat/"
       }
      ]
     }
