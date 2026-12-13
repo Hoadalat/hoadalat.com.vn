@@ -10,21 +10,22 @@
 
 ## Tối ưu từ đầu
 - Web tĩnh (Cloudflare Pages), tiêu đề ≤ 65 ký tự, mô tả 110–160, 1 H1, schema FAQPage/Article/BreadcrumbList, sitemap, og.png.
-- Cụm chủ đề đầu tiên (viết theo thứ tự, đánh [x] khi xong):
-  - [x] hoa-tet-da-lat-2027 – Hoa Tết Đà Lạt 2027: loại hoa, thời điểm đặt, cách chưng lâu
-  - [ ] mua-hoa-da-lat-si – Mua hoa Đà Lạt sỉ: quy cách bó, đặt hàng, gửi xe
-  - [ ] cach-gui-hoa-da-lat-di-xa – Cách gửi hoa Đà Lạt đi xa
+- Cụm chủ đề đầu tiên – TẬP TRUNG SẢN PHẨM HOA (anh Tuấn chốt 13/12/2026). Mỗi bài về một loại hoa/sản phẩm: đặc điểm, các màu/giống phổ biến, mùa đẹp, cách chọn hoa tươi, cách cắm/chăm cho lâu, dùng cho dịp nào, quy cách bó/chậu khi mua. Viết theo thứ tự, đánh [x] khi xong:
+  - [x] hoa-tet-da-lat-2027 – Hoa Tết Đà Lạt 2027
   - [ ] hoa-hong-da-lat – Hoa hồng Đà Lạt
-  - [ ] hoa-cuc-da-lat – Hoa cúc Đà Lạt
-  - [ ] hoa-lily-da-lat – Hoa lily Đà Lạt
+  - [ ] hoa-cuc-da-lat – Hoa cúc Đà Lạt (cúc lưới, cúc mai, cúc chùm…)
+  - [ ] hoa-lily-da-lat – Hoa lily (ly) Đà Lạt
   - [ ] hoa-lay-on-da-lat – Hoa lay ơn Đà Lạt
-  - [ ] lan-ho-diep-lam-dong – Lan hồ điệp Lâm Đồng
+  - [ ] lan-ho-diep-da-lat – Lan hồ điệp Đà Lạt
   - [ ] dia-lan-da-lat – Địa lan Đà Lạt
-  - [ ] cho-hoa-ho-thi-ky – Chợ hoa Hồ Thị Kỷ (nguồn hoa Đà Lạt ở TP.HCM)
-  - [ ] cho-hoa-dam-sen – Chợ hoa Đầm Sen
-  - [ ] lang-hoa-thai-phien – Làng hoa Thái Phiên
-  - [ ] lang-hoa-van-thanh – Làng hoa Vạn Thành
-  - [ ] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng
+  - [ ] hoa-cam-chuong-da-lat – Hoa cẩm chướng Đà Lạt
+  - [ ] hoa-dong-tien-da-lat – Hoa đồng tiền Đà Lạt
+  - [ ] hoa-cat-tuong-da-lat – Hoa cát tường Đà Lạt
+  - [ ] hoa-cam-tu-cau-da-lat – Hoa cẩm tú cầu Đà Lạt
+  - [ ] hoa-baby-da-lat – Hoa baby (bi) Đà Lạt
+  - [ ] hoa-chau-da-lat – Hoa chậu Đà Lạt (cúc chậu, lily chậu, hoa chậu mini)
+  - [ ] cach-chon-hoa-tuoi-lau – Cách chọn và giữ hoa cắt cành tươi lâu
+  - [ ] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng (loại nào đẹp, nhiều hàng vào tháng nào)
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
 ## Việc chờ anh Tuấn
