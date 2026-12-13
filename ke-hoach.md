@@ -10,8 +10,13 @@
 
 ## Tối ưu từ đầu
 - Web tĩnh (Cloudflare Pages), tiêu đề ≤ 65 ký tự, mô tả 110–160, 1 H1, schema FAQPage/Article/BreadcrumbList, sitemap, og.png.
-- Cụm chủ đề đầu tiên – TẬP TRUNG SẢN PHẨM HOA (anh Tuấn chốt 13/12/2026). Mỗi bài về một loại hoa/sản phẩm: đặc điểm, các màu/giống phổ biến, mùa đẹp, cách chọn hoa tươi, cách cắm/chăm cho lâu, dùng cho dịp nào, quy cách bó/chậu khi mua. Viết theo thứ tự, đánh [x] khi xong:
+- Cụm chủ đề đầu tiên – TẬP TRUNG SẢN PHẨM HOA (anh Tuấn chốt 13/12/2026). Mỗi bài về một loại hoa/sản phẩm, BẮT BUỘC có 3 phần chính (anh Tuấn nhấn mạnh):
+    1. **Cách chọn hoa** – nhìn nụ/độ nở, cuống, lá, màu; chọn theo mục đích (chưng lâu, tặng ngay, cắm sự kiện); mua lẻ vs mua sỉ.
+    2. **Cách chăm sóc** – xử lý khi mới mua về, cắt gốc, nước, vị trí đặt, nhiệt độ, thay nước; với hoa chậu: tưới, ánh sáng, giá thể.
+    3. **Lưu ý về hoa** – lỗi hay gặp, dấu hiệu hoa sắp tàn/hoa kém, lưu ý khi vận chuyển, an toàn (phấn hoa, nhựa, vật nuôi nếu có nguồn tin cậy).
+  Ngoài ra: đặc điểm, màu/giống phổ biến, mùa đẹp, dịp dùng, quy cách bó/chậu. Không ghi giá trừ khi có nguồn kèm tháng/năm. Viết theo thứ tự, đánh [x] khi xong:
   - [x] hoa-tet-da-lat-2027 – Hoa Tết Đà Lạt 2027
+  - [ ] cach-chon-hoa-tuoi-lau – Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn (bài trụ, các bài loại hoa link về)
   - [ ] hoa-hong-da-lat – Hoa hồng Đà Lạt
   - [ ] hoa-cuc-da-lat – Hoa cúc Đà Lạt (cúc lưới, cúc mai, cúc chùm…)
   - [ ] hoa-lily-da-lat – Hoa lily (ly) Đà Lạt
@@ -24,7 +29,6 @@
   - [ ] hoa-cam-tu-cau-da-lat – Hoa cẩm tú cầu Đà Lạt
   - [ ] hoa-baby-da-lat – Hoa baby (bi) Đà Lạt
   - [ ] hoa-chau-da-lat – Hoa chậu Đà Lạt (cúc chậu, lily chậu, hoa chậu mini)
-  - [ ] cach-chon-hoa-tuoi-lau – Cách chọn và giữ hoa cắt cành tươi lâu
   - [ ] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng (loại nào đẹp, nhiều hàng vào tháng nào)
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
