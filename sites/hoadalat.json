@@ -300,10 +300,6 @@
       [
        "Gửi đi xa",
        "Hoa nên được bó gọn, bọc giấy, xếp thùng có lỗ thoáng; hỏi nhà xe thời gian đi và nhận hoa ngay khi tới."
-      ],
-      [
-       "Hỏi về nguồn gốc",
-       "Hoa Đà Lạt có nhãn hiệu chứng nhận “Hoa Đà Lạt” do tỉnh Lâm Đồng quản lý; người bán có giấy chứng nhận quyền sử dụng nhãn hiệu sẽ sẵn lòng cho xem."
       ]
      ]
     },
@@ -324,10 +320,6 @@
       [
        "Làng hoa nào ở Đà Lạt lớn nhất?",
        "Thái Phiên và Vạn Thành là hai làng hoa lâu đời, lớn nhất Đà Lạt; ngoài ra còn Hà Đông, Xuân Thành và nhiều vùng hoa ở Đơn Dương, Đức Trọng, Lạc Dương."
-      ],
-      [
-       "Hoa Đà Lạt có thật khác hoa nhập khẩu?",
-       "Hoa Đà Lạt có nhãn hiệu chứng nhận “Hoa Đà Lạt” thuộc UBND tỉnh Lâm Đồng. Khi cần chắc chắn về nguồn gốc, hãy mua của đơn vị được cấp quyền sử dụng nhãn hiệu và hỏi xem giấy chứng nhận."
       ],
       [
        "Mùa nào hoa Đà Lạt nhiều và đẹp nhất?",
@@ -353,12 +345,6 @@
        "tag": "Mua sỉ",
        "title": "Mua hoa Đà Lạt sỉ: quy cách bó, cách đặt hàng và gửi xe",
        "text": "Những điều shop hoa cần hỏi trước khi lấy hàng từ vựa."
-      },
-      {
-       "tag": "Nguồn gốc",
-       "title": "Nhãn hiệu chứng nhận “Hoa Đà Lạt”: là gì, ai được dùng, người mua cần biết gì",
-       "text": "Ai được dùng, cách nhận biết, vì sao người mua nên quan tâm.",
-       "href": "/nhan-hieu-hoa-da-lat/"
       },
       {
        "tag": "Từng loại hoa",

@@ -13,7 +13,6 @@
 - Cụm chủ đề đầu tiên (viết theo thứ tự, đánh [x] khi xong):
   - [x] hoa-tet-da-lat-2027 – Hoa Tết Đà Lạt 2027: loại hoa, thời điểm đặt, cách chưng lâu
   - [ ] mua-hoa-da-lat-si – Mua hoa Đà Lạt sỉ: quy cách bó, đặt hàng, gửi xe
-  - [x] nhan-hieu-hoa-da-lat – Nhãn hiệu chứng nhận "Hoa Đà Lạt" là gì, cách nhận biết
   - [ ] cach-gui-hoa-da-lat-di-xa – Cách gửi hoa Đà Lạt đi xa
   - [ ] hoa-hong-da-lat – Hoa hồng Đà Lạt
   - [ ] hoa-cuc-da-lat – Hoa cúc Đà Lạt
@@ -36,3 +35,4 @@
 - 13/12/2026: web chạy hoadalat.com.vn (Cloudflare Pages, www→root 301, Always HTTPS), Search Console đã xác minh + gửi sitemap. Lịch viết bài tự động 14:34 hằng ngày.
 - Cloudflare Hoadalat có thành viên tuangreencloud@gmail.com (quản trị) – xóa khi bàn giao web.
 - Cách viết bài: tạo tools/gen_<ten>.py theo mẫu tools/gen_hoatet2027.py (dùng tools/article.py: build_article, refresh_sitemap, check_links). Trang chủ: sửa sites/hoadalat.json mục bai-viet, build ra /tmp rồi chỉ copy index.html sang site/.
+- Anh Tuấn yêu cầu (13/12/2026): KHÔNG viết, không nhắc chủ đề nhãn hiệu chứng nhận "Hoa Đà Lạt" trên web (không bài riêng, không câu hỏi đáp, không mẹo kiểm tra nhãn).
