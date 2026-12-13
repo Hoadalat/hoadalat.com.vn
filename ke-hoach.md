@@ -16,7 +16,7 @@
     3. **Lưu ý về hoa** – lỗi hay gặp, dấu hiệu hoa sắp tàn/hoa kém, lưu ý khi vận chuyển, an toàn (phấn hoa, nhựa, vật nuôi nếu có nguồn tin cậy).
   Ngoài ra: đặc điểm, màu/giống phổ biến, mùa đẹp, dịp dùng, quy cách bó/chậu. Không ghi giá trừ khi có nguồn kèm tháng/năm. Viết theo thứ tự, đánh [x] khi xong:
   - [x] hoa-tet-da-lat-2027 – Hoa Tết Đà Lạt 2027
-  - [ ] cach-chon-hoa-tuoi-lau – Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn (bài trụ, các bài loại hoa link về)
+  - [x] cach-chon-hoa-tuoi-lau – Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn (bài trụ, các bài loại hoa link về)
   - [ ] hoa-hong-da-lat – Hoa hồng Đà Lạt
   - [ ] hoa-cuc-da-lat – Hoa cúc Đà Lạt (cúc lưới, cúc mai, cúc chùm…)
   - [ ] hoa-lily-da-lat – Hoa lily (ly) Đà Lạt

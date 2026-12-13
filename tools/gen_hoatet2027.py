@@ -71,7 +71,7 @@ A = dict(
         ('Nông nghiệp & Môi trường – Nông dân Lâm Đồng thận trọng vụ hoa Tết', 'https://nongnghiepmoitruong.vn/nong-dan-lam-dong-than-trong-vu-hoa-tet-d794090.html'),
         ('SGGP – Hoa Tết nườm nượp xuống phố Đà Lạt (Tết 2026)', 'https://www.sggp.org.vn/hoa-tet-nuom-nuop-xuong-pho-da-lat-post837601.html'),
     ],
-    related=[('Trang chủ: các loại hoa, làng hoa và nơi mua hoa Đà Lạt', '/')],
+    related=[('Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn', '/cach-chon-hoa-tuoi-lau/'), ('Trang chủ: các loại hoa, làng hoa và nơi mua hoa Đà Lạt', '/')],
 )
 
 if __name__ == '__main__':
