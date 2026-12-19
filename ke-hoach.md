@@ -33,9 +33,9 @@
   - [x] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng (loại nào đẹp, nhiều hàng vào tháng nào)
   - [x] mua-hoa-da-lat-si – Mua hoa Đà Lạt sỉ: quy cách bó, cách đặt hàng và gửi xe
   - [x] hoa-huong-duong-da-lat – Hoa hướng dương Đà Lạt
-  - [ ] hoa-rum-da-lat – Hoa rum (calla) Đà Lạt
-  - [ ] hoa-salem-da-lat – Hoa salem (limonium) Đà Lạt
-  - [ ] hoa-thach-thao-da-lat – Hoa thạch thảo Đà Lạt
+  - [x] hoa-rum-da-lat – Hoa rum (calla) Đà Lạt
+  - [x] hoa-salem-da-lat – Hoa salem (limonium) Đà Lạt
+  - [x] hoa-thach-thao-da-lat – Hoa thạch thảo Đà Lạt
   - [ ] hoa-tulip-da-lat – Hoa tulip Đà Lạt
   - [ ] hoa-mom-soi-da-lat – Hoa mõm sói Đà Lạt
   - [ ] sen-da-da-lat – Sen đá Đà Lạt
@@ -45,7 +45,7 @@
   - [ ] hoa-hong-mon-da-lat – Hoa hồng môn Lâm Đồng
   - [ ] hoa-dien-vi-da-lat – Hoa diên vĩ (iris) Đà Lạt
   - [ ] hoa-mao-luong-da-lat – Hoa mao lương (ranunculus) Đà Lạt
-  - [ ] hoa-bat-tu-da-lat – Hoa bất tử và hoa khô Đà Lạt
+  - [x] hoa-bat-tu-da-lat – Hoa bất tử và hoa khô Đà Lạt
   - [ ] cho-hoa-da-lat – Chợ hoa Đà Lạt: mua hoa ở đâu
   - [ ] lang-hoa-da-lat – Làng hoa Đà Lạt (Thái Phiên, Vạn Thành, Hà Đông…)
   - [ ] gui-hoa-da-lat-di-xa – Cách gửi và vận chuyển hoa Đà Lạt đi xa
