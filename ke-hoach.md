@@ -27,9 +27,9 @@
   - [x] hoa-cam-chuong-da-lat – Hoa cẩm chướng Đà Lạt
   - [x] hoa-dong-tien-da-lat – Hoa đồng tiền Đà Lạt
   - [x] hoa-cat-tuong-da-lat – Hoa cát tường Đà Lạt
-  - [ ] hoa-cam-tu-cau-da-lat – Hoa cẩm tú cầu Đà Lạt
-  - [ ] hoa-baby-da-lat – Hoa baby (bi) Đà Lạt
-  - [ ] hoa-chau-da-lat – Hoa chậu Đà Lạt (cúc chậu, lily chậu, hoa chậu mini)
+  - [x] hoa-cam-tu-cau-da-lat – Hoa cẩm tú cầu Đà Lạt
+  - [x] hoa-baby-da-lat – Hoa baby (bi) Đà Lạt
+  - [x] hoa-chau-da-lat – Hoa chậu Đà Lạt (cúc chậu, lily chậu, hoa chậu mini)
   - [ ] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng (loại nào đẹp, nhiều hàng vào tháng nào)
   - [ ] mua-hoa-da-lat-si – Mua hoa Đà Lạt sỉ: quy cách bó, cách đặt hàng và gửi xe
   - [ ] hoa-huong-duong-da-lat – Hoa hướng dương Đà Lạt
