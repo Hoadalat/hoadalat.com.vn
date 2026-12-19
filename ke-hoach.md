@@ -79,3 +79,13 @@
 - Cách viết bài: tạo tools/gen_<ten>.py theo mẫu tools/gen_hoatet2027.py (dùng tools/article.py: build_article, refresh_sitemap, check_links). Trang chủ: sửa sites/hoadalat.json mục bai-viet, build ra /tmp rồi chỉ copy index.html sang site/.
 - Anh Tuấn yêu cầu (13/12/2026): KHÔNG viết, không nhắc chủ đề nhãn hiệu chứng nhận "Hoa Đà Lạt" trên web (không bài riêng, không câu hỏi đáp, không mẹo kiểm tra nhãn).
 - Bản tiếng Anh (chốt 13/12/2026): CHƯA làm. Khi có ~20–30 bài tiếng Việt và có lượt xem Google (2–3 tháng), chỉ làm 3–5 trang tiếng Anh nhắm khách mua sỉ/nhập khẩu (Da Lat flower wholesalers, cut flowers by season, packing & shipping). Khách du lịch nước ngoài đã có LaDo Travel (en/ko).
+
+## Facebook – Trang "Cẩm nang Hoa Đà Lạt - hoadalat.com.vn" (facebook.com/hoadalat.com.vn)
+Lịch tự động đăng 1 bài/ngày (19:47). Mỗi bài web chỉ chia sẻ 1 lần; thêm dòng vào danh sách dưới sau khi đăng.
+- [x] festival-hoa-da-lat-2026 (19/12/2026)
+
+## TikTok @hoadalat.com.vn
+- [x] festival-hoa-da-lat-2026 (đăng 19/12/2026)
+- [x] meo-giu-hoa-tuoi-lau (hẹn 20/12/2026 19:00)
+- [x] lich-mua-hoa-tet-2027 (hẹn 22/12/2026 19:00)
+Video dựng bằng tools/tiktok.py (kịch bản trong VIDEOS).
