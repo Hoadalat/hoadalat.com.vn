@@ -19,7 +19,7 @@
   - [x] cach-chon-hoa-tuoi-lau – Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn (bài trụ, các bài loại hoa link về)
   - [x] hoa-hong-da-lat – Hoa hồng Đà Lạt
   - [x] hoa-cuc-da-lat – Hoa cúc Đà Lạt (cúc lưới, cúc mai, cúc chùm…)
-  - [ ] hoa-lily-da-lat – Hoa lily (ly) Đà Lạt
+  - [x] hoa-lily-da-lat – Hoa lily (ly) Đà Lạt
   - [ ] hoa-lay-on-da-lat – Hoa lay ơn Đà Lạt
   - [ ] lan-ho-diep-da-lat – Lan hồ điệp Đà Lạt
   - [ ] dia-lan-da-lat – Địa lan Đà Lạt

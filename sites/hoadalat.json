@@ -109,7 +109,11 @@
        "name": "Hoa lily (ly)",
        "tag": "Cắt cành",
        "scene": "flower",
-       "text": "Hoa thơm, sang, được ưa chuộng dịp Tết và lễ cưới. Có cả lily cắt cành và lily chậu nhiều màu."
+       "text": "Hoa thơm, sang, được ưa chuộng dịp Tết và lễ cưới. Có cả lily cắt cành và lily chậu nhiều màu.",
+       "link": {
+        "label": "Cách chọn & chăm hoa lily",
+        "href": "/hoa-lily-da-lat/"
+       }
       },
       {
        "name": "Lay ơn (layơn)",
@@ -371,6 +375,12 @@
        "title": "Hoa hồng Đà Lạt: cách chọn, chăm sóc và những lưu ý để hồng tươi lâu",
        "text": "Chọn bó hồng tươi, cắt gốc trong nước, tỉa cánh bảo vệ, cứu hồng bị gục cổ.",
        "href": "/hoa-hong-da-lat/"
+      },
+      {
+       "tag": "Hoa lily",
+       "title": "Hoa lily Đà Lạt: cách chọn, chăm sóc và những lưu ý để ly nở đẹp, bền lâu",
+       "text": "Chọn cành theo độ nụ, chăm cho nụ nở hết, tỉa nhị tránh phấn, lưu ý an toàn với mèo.",
+       "href": "/hoa-lily-da-lat/"
       }
      ]
     }
