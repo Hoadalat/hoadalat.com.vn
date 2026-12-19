@@ -20,6 +20,7 @@
   - [x] hoa-hong-da-lat – Hoa hồng Đà Lạt
   - [x] hoa-cuc-da-lat – Hoa cúc Đà Lạt (cúc lưới, cúc mai, cúc chùm…)
   - [x] hoa-lily-da-lat – Hoa lily (ly) Đà Lạt
+  - [x] festival-hoa-da-lat-2026 – Festival Hoa Đà Lạt 2026 (bài theo mùa, anh Tuấn yêu cầu 19/12/2026)
   - [ ] hoa-lay-on-da-lat – Hoa lay ơn Đà Lạt
   - [ ] lan-ho-diep-da-lat – Lan hồ điệp Đà Lạt
   - [ ] dia-lan-da-lat – Địa lan Đà Lạt
@@ -31,6 +32,9 @@
   - [ ] hoa-chau-da-lat – Hoa chậu Đà Lạt (cúc chậu, lily chậu, hoa chậu mini)
   - [ ] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng (loại nào đẹp, nhiều hàng vào tháng nào)
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
+
+## Chuẩn chất lượng bài (anh Tuấn yêu cầu 19/12/2026)
+- Bài phải dài, kỹ, không quá ngắn: tối thiểu khoảng 2.500 từ nội dung (đếm chữ trong <main>), có bảng so sánh, mục lục, hỏi đáp 6 câu, nguồn đầy đủ.
 
 ## Việc chờ anh Tuấn
 - Email riêng cho dự án → tài khoản GitHub riêng → repo + Cloudflare Pages.
