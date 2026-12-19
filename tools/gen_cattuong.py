@@ -77,6 +77,24 @@ A = dict(
 <li><strong>Cát tường + cúc + lay ơn:</strong> bình Tết bền và nhiều tầng. Xem <a href="/hoa-lay-on-da-lat/">bài hoa lay ơn</a>.</li>
 </ul>
 <p>Xem thêm hướng dẫn chung: <a href="/cach-chon-hoa-tuoi-lau/">Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn</a>.</p>'''),
+        ('y-nghia', 'Ý nghĩa, dịp dùng và cách bảo quản cát tường khi chưa cắm', '''
+<h3>Ý nghĩa tên gọi</h3>
+<p>Ở Việt Nam, cái tên “cát tường” (may mắn, tốt lành) khiến loài hoa này được chọn nhiều cho dịp đầu năm, khai trương, tân gia và đám cưới. Cát tường tím thường được xem là biểu tượng của tình cảm thủy chung; cát tường trắng, kem gợi sự tinh khôi nên rất hợp hoa cưới, hoa cầm tay cô dâu.</p>
+<table>
+<tr><th>Dịp</th><th>Gợi ý</th></tr>
+<tr><td>Đám cưới</td><td>Trắng, kem, hồng phấn cánh kép; làm hoa sát ngày</td></tr>
+<tr><td>Tết, tân gia</td><td>Tím, hồng, viền tím; cành nhiều nụ để nở dần</td></tr>
+<tr><td>Tặng thầy cô, mẹ</td><td>Bó cát tường phối baby, cẩm chướng</td></tr>
+<tr><td>Trang trí bàn tiệc</td><td>Cát tường mini, cắm bình thấp để khách nhìn qua được</td></tr>
+</table>
+<h3>Bảo quản khi chưa kịp cắm</h3>
+<ul>
+<li>Nếu mua về mà chưa cắm ngay, tháo giấy gói, cắt gốc và dựng cả bó trong xô nước sạch ở nơi mát, tối.</li>
+<li>Đừng để hoa nằm khô trong túi nilon dưới nắng hay trong xe – cánh mỏng mất nước rất nhanh.</li>
+<li>Shop hoa thường “dưỡng” cát tường vài giờ trong nước mát trước khi bó, giúp cành cứng và cánh căng.</li>
+</ul>
+<h3>Cát tường hay hồng?</h3>
+<p>Nhiều người chọn cát tường cánh kép thay cho hồng vì dáng tương tự, cánh mềm hơn, bình bền hơn và giá thường mềm hơn tính trên mỗi bông. Ngược lại, hồng có mùi thơm nhẹ ở một số giống và cho cảm giác “sang” quen thuộc. Bó hoa kết hợp cả hai là lựa chọn cân bằng.</p>'''),
     ],
     faq=[
         ('Hoa cát tường cắm được bao lâu?', 'Nếu mua cành có 2–3 bông nở và nhiều nụ lên màu, cắt gốc và thay nước đều, cát tường thường đẹp khoảng 7–10 ngày hoặc hơn.'),

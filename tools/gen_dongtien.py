@@ -75,6 +75,20 @@ A = dict(
 <li><strong>Đồng tiền nhuộm, kim tuyến:</strong> đẹp lạ nhưng thường kém bền hơn hoa tự nhiên.</li>
 </ul>
 <p>Đồng tiền phối rất hợp với <a href="/hoa-cam-chuong-da-lat/">cẩm chướng</a> và cúc trong bình Tết. Tổng quan các loại hoa chưng Tết xem tại <a href="/hoa-tet-da-lat-2027/">Hoa Tết Đà Lạt 2027</a>.</p>'''),
+        ('y-nghia', 'Ý nghĩa, dịp dùng và quy cách bó đồng tiền', '''
+<h3>Ý nghĩa theo cách gọi của người Việt</h3>
+<p>Tên “đồng tiền” khiến loài hoa này gắn với mong ước tài lộc, buôn bán thuận lợi, nên hay xuất hiện trong kệ hoa khai trương, bình hoa đầu năm ở cửa hàng và bàn thờ Thần Tài. Bông tròn, màu tươi cũng tượng trưng cho sự vui vẻ, lạc quan – vì vậy đồng tiền mini rất hợp bó hoa tặng bạn bè, đồng nghiệp, chúc mừng tốt nghiệp.</p>
+<table>
+<tr><th>Dịp</th><th>Gợi ý màu và kiểu</th></tr>
+<tr><td>Tết, khai trương</td><td>Đỏ, vàng, cam; bông to cành dài; chậu nhiều nụ</td></tr>
+<tr><td>Sinh nhật, chúc mừng</td><td>Hồng, cam, vàng; mini phối baby</td></tr>
+<tr><td>Thăm người ốm</td><td>Màu nhẹ (kem, hồng phấn, vàng nhạt), bó nhỏ, ít mùi</td></tr>
+<tr><td>Trang trí văn phòng</td><td>Bình 3–5 bông mini, thay mỗi tuần</td></tr>
+</table>
+<h3>Quy cách bó ở vựa</h3>
+<p>Đồng tiền cắt cành ở vựa thường được bó theo chục hoặc theo bó cố định số cành; mỗi bông có thể được chụp một mũ nhựa hoặc giấy để giữ cánh và đỡ cổ. Hàng đi xa thường xếp trong thùng carton, bông hướng ra hai đầu để không đè nhau. Khi nhận hàng, đừng vội tháo mũ chụp: hãy cắt gốc, cắm nước nông cho hoa uống nước vài giờ rồi mới tháo, cổ bông sẽ cứng cáp hơn.</p>
+<h3>So sánh nhanh với cúc và cẩm chướng</h3>
+<p>Nếu cần hoa bền nhất cho bình gia đình, cúc và cẩm chướng thường giữ được lâu hơn đồng tiền. Đổi lại, đồng tiền cho màu sắc rực rỡ, bông to, gây ấn tượng mạnh ngay từ xa – rất hợp kệ hoa và bình trang trí ngắn ngày. Nhiều người kết hợp: đồng tiền làm điểm nhấn, cúc và cẩm chướng làm phần nền.</p>'''),
     ],
     faq=[
         ('Vì sao hoa đồng tiền hay bị gục cổ?', 'Cành đồng tiền rỗng, mềm và không có lá; khi ngâm nước sâu hoặc nước bẩn, vi khuẩn làm tắc mạch dẫn nước nên cổ bông thiếu nước và gập xuống.'),
