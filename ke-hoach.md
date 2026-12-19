@@ -40,11 +40,11 @@
   - [x] hoa-mom-soi-da-lat – Hoa mõm sói Đà Lạt
   - [x] sen-da-da-lat – Sen đá Đà Lạt
   - [x] hoa-lavender-da-lat – Hoa oải hương (lavender) Đà Lạt
-  - [ ] hoa-trang-nguyen-da-lat – Hoa trạng nguyên Đà Lạt
-  - [ ] hoa-thuoc-duoc-da-lat – Hoa thược dược Đà Lạt
-  - [ ] hoa-hong-mon-da-lat – Hoa hồng môn Lâm Đồng
-  - [ ] hoa-dien-vi-da-lat – Hoa diên vĩ (iris) Đà Lạt
-  - [ ] hoa-mao-luong-da-lat – Hoa mao lương (ranunculus) Đà Lạt
+  - [x] hoa-trang-nguyen-da-lat – Hoa trạng nguyên Đà Lạt
+  - [x] hoa-thuoc-duoc-da-lat – Hoa thược dược Đà Lạt
+  - [x] hoa-hong-mon-da-lat – Hoa hồng môn Lâm Đồng
+  - [x] hoa-dien-vi-da-lat – Hoa diên vĩ (iris) Đà Lạt
+  - [x] hoa-mao-luong-da-lat – Hoa mao lương (ranunculus) Đà Lạt
   - [x] hoa-bat-tu-da-lat – Hoa bất tử và hoa khô Đà Lạt
   - [ ] cho-hoa-da-lat – Chợ hoa Đà Lạt: mua hoa ở đâu
   - [ ] lang-hoa-da-lat – Làng hoa Đà Lạt (Thái Phiên, Vạn Thành, Hà Đông…)
