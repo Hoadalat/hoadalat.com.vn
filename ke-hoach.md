@@ -36,10 +36,10 @@
   - [x] hoa-rum-da-lat – Hoa rum (calla) Đà Lạt
   - [x] hoa-salem-da-lat – Hoa salem (limonium) Đà Lạt
   - [x] hoa-thach-thao-da-lat – Hoa thạch thảo Đà Lạt
-  - [ ] hoa-tulip-da-lat – Hoa tulip Đà Lạt
-  - [ ] hoa-mom-soi-da-lat – Hoa mõm sói Đà Lạt
-  - [ ] sen-da-da-lat – Sen đá Đà Lạt
-  - [ ] hoa-lavender-da-lat – Hoa oải hương (lavender) Đà Lạt
+  - [x] hoa-tulip-da-lat – Hoa tulip Đà Lạt
+  - [x] hoa-mom-soi-da-lat – Hoa mõm sói Đà Lạt
+  - [x] sen-da-da-lat – Sen đá Đà Lạt
+  - [x] hoa-lavender-da-lat – Hoa oải hương (lavender) Đà Lạt
   - [ ] hoa-trang-nguyen-da-lat – Hoa trạng nguyên Đà Lạt
   - [ ] hoa-thuoc-duoc-da-lat – Hoa thược dược Đà Lạt
   - [ ] hoa-hong-mon-da-lat – Hoa hồng môn Lâm Đồng
