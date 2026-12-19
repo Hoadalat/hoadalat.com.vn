@@ -31,7 +31,8 @@ ART_CSS = """
 .art table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.94rem;background:var(--paper);border-top:1.5px solid var(--ink)}
 .art th,.art td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
 .art th{font-weight:600;background:var(--soft)}
-.tablewrap{overflow-x:auto}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:640px){.tablewrap table{min-width:560px}}
 .art .note{background:#fbf3dc;border-left:3px solid var(--sun);padding:12px 16px;border-radius:0 6px 6px 0;margin:18px 0}
 .art .src{font-size:.9rem;padding-left:20px}.art .src li{margin:.25em 0}
 .toc{position:sticky;top:88px;align-self:start;font-size:.92rem}
