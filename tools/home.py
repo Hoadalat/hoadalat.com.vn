@@ -249,6 +249,7 @@ def head(title, desc, url, ogtype='website', extra='', image=None):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="p:domain_verify" content="5766842db86e95fd2675dc15b19163c9">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="{ogtype}"><meta property="og:url" content="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
