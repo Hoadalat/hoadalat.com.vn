@@ -84,6 +84,24 @@ A = dict(
 <li><strong>Baby + cát tường:</strong> bó hoa cưới mềm mại. Xem <a href="/hoa-cat-tuong-da-lat/">bài cát tường</a>.</li>
 <li><strong>Bó baby nguyên khối:</strong> bó tròn lớn, giấy gói trơn – đơn giản mà sang.</li>
 </ul>'''),
+        ('y-nghia', 'Ý nghĩa, dịp dùng và cách bó một bó baby đẹp', '''
+<h3>Ý nghĩa</h3>
+<p>Baby thường được xem là biểu tượng của tình yêu trong sáng, sự ngây thơ và tình cảm bền lâu – vì vậy baby trắng xuất hiện rất nhiều trong hoa cưới và hoa cầu hôn. Những bông nhỏ li ti kết thành khối cũng gợi hình ảnh “nhiều điều nhỏ bé làm nên hạnh phúc”, nên bó baby rất hợp tặng bạn thân, tặng người yêu dịp kỷ niệm.</p>
+<table>
+<tr><th>Dịp</th><th>Gợi ý</th></tr>
+<tr><td>Cưới hỏi, cầu hôn</td><td>Baby trắng bông kép, bó tròn hoặc phối hồng trắng</td></tr>
+<tr><td>Tốt nghiệp</td><td>Bó baby lớn hoặc baby nhuộm màu trường</td></tr>
+<tr><td>Sinh nhật, kỷ niệm</td><td>Baby hồng nhạt, baby phối hồng</td></tr>
+<tr><td>Trang trí nhà, quán</td><td>Baby khô cắm lọ thủy tinh</td></tr>
+</table>
+<h3>Tự bó một bó baby tròn</h3>
+<ol>
+<li>Tỉa sạch lá và nhánh nhỏ ở nửa dưới mỗi cành.</li>
+<li>Cầm một cành làm tâm, lần lượt đặt các cành khác xoắn nghiêng cùng một chiều quanh tâm (kiểu bó xoắn ốc), xoay bó sau mỗi cành.</li>
+<li>Kiểm tra mặt trên tròn đều, buộc chặt ở điểm giao các cành bằng dây chun hoặc dây thừng.</li>
+<li>Cắt bằng gốc, quấn bông ẩm và giấy bạc ở gốc nếu mang đi xa, rồi gói giấy bên ngoài.</li>
+</ol>
+<p>Một bó baby cỡ vừa thường cần khoảng 1–2 bó (theo quy cách vựa) tùy độ dày mong muốn – hỏi người bán để ước lượng trước khi mua.</p>'''),
     ],
     faq=[
         ('Hoa baby cắm bình được bao lâu?', 'Baby tươi thường đẹp khoảng 5–7 ngày nếu thay nước, cắt gốc đều và để nơi mát thoáng; sau đó có thể để khô tự nhiên làm hoa khô.'),

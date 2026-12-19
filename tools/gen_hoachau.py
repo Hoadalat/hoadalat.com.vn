@@ -76,6 +76,23 @@ A = dict(
 <li><strong>Sen đá:</strong> dễ nuôi tiếp nhất; tăng ánh sáng, giảm tưới.</li>
 </ul>
 <p>Xem thêm: <a href="/hoa-tet-da-lat-2027/">Hoa Tết Đà Lạt 2027</a> và <a href="/hoa-cuc-da-lat/">Hoa cúc Đà Lạt</a>.</p>'''),
+        ('theo-khong-gian', 'Chọn hoa chậu theo không gian trưng bày', '''
+<table>
+<tr><th>Không gian</th><th>Nên chọn</th><th>Tránh</th></tr>
+<tr><td>Phòng khách có máy lạnh</td><td>Lan hồ điệp, địa lan, lily chậu</td><td>Hoa cần nắng nhiều (cúc, dạ yến thảo) để lâu trong phòng tối</td></tr>
+<tr><td>Hiên, ban công nắng sáng</td><td>Cúc chậu, thu hải đường, dạ yến thảo, păng-xê</td><td>Cẩm tú cầu ở chỗ nắng trưa gắt</td></tr>
+<tr><td>Bàn làm việc</td><td>Sen đá, hồ điệp mini, cúc mini</td><td>Chậu lớn, hoa nhiều phấn hoặc mùi đậm</td></tr>
+<tr><td>Cửa hàng, quầy lễ tân</td><td>Hồ điệp, địa lan, cúc mâm xôi</td><td>Hoa dễ rụng cánh làm bẩn sàn</td></tr>
+<tr><td>Bàn thờ</td><td>Cúc vàng chậu nhỏ, lan</td><td>Chậu quá cao che lư hương, hoa nhiều phấn</td></tr>
+</table>
+<h3>Ước lượng số chậu</h3>
+<p>Một phòng khách cỡ vừa thường chỉ cần một chậu điểm nhấn (lan hoặc lily) và một đến hai chậu nhỏ hơn ở kệ, bàn trà. Nhiều chậu quá dễ rối mắt và khó chăm. Ở hiên, nên xếp chậu theo bậc: chậu cao phía sau, chậu thấp phía trước, chừa lối đi và chỗ tưới.</p>
+<h3>Chậu sứ, chậu nhựa hay giỏ?</h3>
+<ul>
+<li><strong>Chậu nhựa có lỗ thoát:</strong> nhẹ, dễ tưới, rễ ít úng – nên giữ lại bên trong rồi lồng vào chậu sứ trang trí.</li>
+<li><strong>Chậu sứ không lỗ:</strong> đẹp nhưng dễ đọng nước; nếu dùng, phải tưới ít và đổ nước thừa.</li>
+<li><strong>Giỏ mây, giỏ tre:</strong> lót túi nilon có lỗ nhỏ hoặc đặt chậu nhựa bên trong để giỏ không mục.</li>
+</ul>'''),
     ],
     faq=[
         ('Hoa chậu nào chưng Tết bền nhất?', 'Lan hồ điệp, địa lan và cúc chậu thuộc nhóm bền nhất; sen đá thì có thể nuôi lâu dài.'),
