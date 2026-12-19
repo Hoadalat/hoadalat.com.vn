@@ -54,6 +54,21 @@ A = dict(
 <li><strong>Mùa Tết:</strong> nhà xe rất đông, đặt chỗ sớm, chấp nhận cước cao hơn ngày thường.</li>
 </ul>
 <p>Xem thêm: <a href="/mua-hoa-da-lat-si/">Mua hoa Đà Lạt sỉ</a>, <a href="/cho-hoa-da-lat/">Chợ hoa Đà Lạt</a>.</p>'''),
+        ('bang-tom-tat', 'Bảng tóm tắt cách gói từng loại hoa', '''
+<table>
+<tr><th>Loại hoa</th><th>Độ nụ khi gửi xa</th><th>Gói gốc</th><th>Lưu ý riêng</th></tr>
+<tr><td>Hồng</td><td>Nụ hé, bóp chắc tay</td><td>Giấy ẩm + túi</td><td>Bọc từng bông hoặc lưới bảo vệ</td></tr>
+<tr><td>Cúc</td><td>Nở 1/3–1/2</td><td>Giấy ẩm + túi</td><td>Rất bền, ít cần lo</td></tr>
+<tr><td>Lily</td><td>Nụ lên màu, chưa bung</td><td>Giấy ẩm + túi</td><td>Không để nụ chạm nhau; tỉa nhị khi nở</td></tr>
+<tr><td>Lay ơn</td><td>1 nụ dưới hé màu</td><td>Giấy ẩm + túi</td><td>Để đứng, tránh cong ngọn</td></tr>
+<tr><td>Cát tường</td><td>2–3 bông nở, nhiều nụ</td><td>Giấy ẩm + túi</td><td>Không đè – cánh mỏng dễ dập</td></tr>
+<tr><td>Cẩm tú cầu</td><td>Nở gần hết</td><td>Ống nước hoặc bông đẫm nước</td><td>Bọc túi giữ ẩm bông; ngâm cả bông khi nhận</td></tr>
+<tr><td>Đồng tiền</td><td>Tâm bông 1–2 vòng nhị</td><td>Giấy ẩm, cắm nước nông khi nhận</td><td>Giữ mũ chụp bảo vệ cổ bông</td></tr>
+<tr><td>Lan cắt cành</td><td>Còn vài nụ đầu cành</td><td>Ống nước nhỏ</td><td>Bọc lưới, cố định que</td></tr>
+<tr><td>Sen đá, hoa chậu</td><td>–</td><td>Đất hơi khô, bọc chậu</td><td>Xếp đứng, chèn chặt</td></tr>
+</table>
+<h3>Thời gian tối đa nên để hoa trong thùng</h3>
+<p>Một nguyên tắc thực tế: hoa cắt cành được quấn gốc giữ ẩm và giữ mát thường chịu được khoảng một ngày trên đường. Quá thời gian đó, nhất là không có xe lạnh, hoa dễ bị nở bung, dập, vàng lá. Nếu hành trình dài hơn, cân nhắc chọn loại bền (cúc, cẩm chướng, salem), nụ chặt hơn, hoặc gửi theo xe có khoang lạnh.</p>'''),
     ],
     faq=[
         ('Hoa nào mang từ Đà Lạt đi xa bền nhất?', 'Cúc, cẩm chướng, salem, cát tường, baby, hồng môn, sen đá và hoa khô là những loại chịu vận chuyển tốt nhất.'),

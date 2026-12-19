@@ -54,6 +54,19 @@ A = dict(
 <li><strong>Hoa ăn được?</strong> Ở một số nước, hoa păng-xê được dùng trang trí món ăn; nhưng hoa mua ở chợ, nhà vườn thường đã phun thuốc – không nên ăn.</li>
 </ul>
 <p>Xem thêm: <a href="/hoa-chau-da-lat/">Hoa chậu Đà Lạt</a>, <a href="/hoa-thach-thao-da-lat/">Hoa thạch thảo Đà Lạt</a>.</p>'''),
+        ('trang-tri', 'Trang trí với păng-xê: giỏ treo, bồn hoa, chậu mini', '''
+<p>Păng-xê có thân thấp, bông nhiều và rất nhiều màu – lý tưởng để tạo những mảng màu nhỏ quanh nhà. Một số cách dùng quen thuộc ở Đà Lạt:</p>
+<table>
+<tr><th>Kiểu</th><th>Cách làm</th><th>Lưu ý</th></tr>
+<tr><td>Giỏ treo ban công</td><td>3–5 cây păng-xê một giỏ, phối dạ yến thảo hoặc thường xuân rủ</td><td>Giỏ khô nhanh, kiểm tra nước mỗi ngày khi trời nắng</td></tr>
+<tr><td>Bồn hoa viền lối đi</td><td>Trồng thành hàng theo màu (tím – vàng – trắng)</td><td>Cần nắng sáng; ngắt hoa tàn định kỳ</td></tr>
+<tr><td>Chậu mini để bàn</td><td>1 cây/chậu nhỏ, chậu gốm trắng</td><td>Chỉ để trong nhà vài ngày rồi đưa ra chỗ sáng</td></tr>
+<tr><td>Khay hoa nhiều màu</td><td>Xếp nhiều chậu nhỏ trong khay gỗ</td><td>Dễ xoay vòng chậu ra nắng</td></tr>
+</table>
+<h3>Mua păng-xê ở Đà Lạt</h3>
+<p>Păng-xê thường được bán dạng bầu nhỏ hoặc chậu nhỏ ở các vườn hoa chậu, chợ hoa và cửa hàng cây cảnh. Mua dạng bầu rồi tự trồng vào chậu, giỏ sẽ rẻ hơn. Nếu mang về vùng nóng, chọn cây còn nhiều nụ, gốc chắc, và mua sát ngày về.</p>
+<h3>Păng-xê theo mùa</h3>
+<p>Ở Đà Lạt, păng-xê có thể trồng gần như quanh năm, nhưng đẹp nhất vào mùa khô mát (khoảng tháng 11 – 4) khi trời nắng nhẹ, đêm lạnh. Mùa mưa, cây dễ thối gốc, hoa bị dập – cần chậu thoát nước tốt và để nơi có mái che mưa.</p>'''),
     ],
     faq=[
         ('Păng-xê có trồng được ở TP.HCM không?', 'Được nhưng khó giữ lâu; nên mua vào mùa mát, đặt nơi nắng sáng râm trưa, tưới sáng sớm và xem như hoa chưng một mùa.'),

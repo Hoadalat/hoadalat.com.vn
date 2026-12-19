@@ -54,6 +54,19 @@ A = dict(
 <li><strong>Vận chuyển:</strong> bọc từng bông, giữ ấm vừa (không để khoang quá lạnh).</li>
 </ul>
 <p>Xem thêm: <a href="/hoa-rum-da-lat/">Hoa rum (calla)</a> – “họ hàng” cùng họ Ráy, và <a href="/hoa-chau-da-lat/">Hoa chậu Đà Lạt</a>.</p>'''),
+        ('chon-theo-dip', 'Chọn hồng môn theo không gian và dịp', '''
+<table>
+<tr><th>Không gian / dịp</th><th>Gợi ý</th><th>Lý do</th></tr>
+<tr><td>Quầy lễ tân, sảnh</td><td>Chậu hồng môn đỏ lá to</td><td>Nổi bật, chịu máy lạnh khá tốt nếu không bị gió thổi thẳng</td></tr>
+<tr><td>Bàn làm việc</td><td>Chậu mini hồng, trắng</td><td>Gọn, ít rụng lá, ra hoa nhiều đợt</td></tr>
+<tr><td>Kệ hoa khai trương</td><td>Hồng môn cắt cành đỏ phối lá nhiệt đới</td><td>Bền 2–3 tuần, không xuống sắc nhanh như hoa cánh mỏng</td></tr>
+<tr><td>Bình phòng khách hiện đại</td><td>3–5 cành hồng môn trắng, xanh trong bình thủy tinh</td><td>Đường nét sạch, hợp nội thất tối giản</td></tr>
+<tr><td>Tết</td><td>Chậu đỏ nhiều bông hoặc bình hồng môn + địa lan</td><td>Màu đỏ may mắn, bền suốt Tết</td></tr>
+</table>
+<h3>So sánh nhanh hồng môn và rum (calla)</h3>
+<p>Hồng môn và rum đều thuộc họ Ráy, đều có “mo” bao quanh nhụy. Khác biệt: mo hồng môn dày, bóng như sáp, hình trái tim, phẳng; mo rum mỏng, cuộn phễu. Hồng môn ưa ấm và ẩm, bền hơn trong bình; rum ưa mát hơn và cuống mọng nước, dễ nứt. Khi phối cùng một bình, cắm ít nước để hợp cả hai.</p>
+<h3>Hồng môn đi xa</h3>
+<p>Hồng môn cắt cành rất hợp gửi đi tỉnh: mỗi bông thường được bọc túi, gốc có ống nước nhỏ. Chỉ cần tránh để thùng hàng ở khoang quá lạnh hoặc quá nóng; nhận hàng thì cắt lại gốc, cắm nước và lau mo bằng khăn ẩm cho bóng.</p>'''),
     ],
     faq=[
         ('Hồng môn cắm bình được bao lâu?', 'Hồng môn rất bền, thường đẹp khoảng 2–3 tuần nếu thay nước định kỳ và tránh lạnh.'),

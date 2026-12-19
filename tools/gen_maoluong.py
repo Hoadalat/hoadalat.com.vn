@@ -45,6 +45,24 @@ A = dict(
 <li>Mao lương + hồng + cát tường: bó cưới tông pastel. Xem <a href="/hoa-hong-da-lat/">bài hoa hồng</a>, <a href="/hoa-cat-tuong-da-lat/">cát tường</a>.</li>
 <li>Mao lương + baby + lá bạc: nhẹ nhàng, châu Âu. Xem <a href="/hoa-baby-da-lat/">baby</a>.</li>
 </ul>'''),
+        ('so-sanh', 'Mao lương, hồng hay mẫu đơn: chọn loại nào?', '''
+<p>Mao lương thường được chọn khi muốn có vẻ đẹp “nhiều lớp cánh” như hồng hay mẫu đơn nhưng nhỏ nhắn, mềm mại hơn. Bảng dưới giúp bạn quyết định:</p>
+<table>
+<tr><th></th><th>Mao lương</th><th>Hồng</th><th>Mẫu đơn (nhập)</th></tr>
+<tr><td>Dáng bông</td><td>Tròn, cánh mỏng như giấy lụa, nhiều lớp</td><td>Cúp, cánh dày hơn</td><td>Bông rất to, xòe</td></tr>
+<tr><td>Độ bền</td><td>Khoảng 5–7 ngày</td><td>Khoảng 5–10 ngày tùy giống</td><td>Ngắn, nở rất nhanh</td></tr>
+<tr><td>Nguồn</td><td>Đà Lạt đã trồng, số lượng ít</td><td>Rất nhiều ở Đà Lạt</td><td>Chủ yếu nhập khẩu</td></tr>
+<tr><td>Giá</td><td>Cao</td><td>Đa dạng</td><td>Rất cao</td></tr>
+<tr><td>Hợp</td><td>Hoa cưới, bó nhỏ tinh tế</td><td>Mọi dịp</td><td>Sự kiện sang trọng</td></tr>
+</table>
+<h3>Mẹo dùng mao lương tiết kiệm</h3>
+<ul>
+<li>Dùng mao lương làm điểm nhấn (3–5 bông) giữa nền hồng, cát tường, baby thay vì cả bó mao lương.</li>
+<li>Chọn màu cam đào, hồng phấn – những màu nổi bật nhất của mao lương – để vài bông cũng đủ thu hút.</li>
+<li>Đặt trước với nhà vườn hoặc shop từ vài ngày, nhất là mùa cưới, vì số lượng mao lương Đà Lạt còn hạn chế.</li>
+</ul>
+<h3>Mao lương nở dần ra sao?</h3>
+<p>Ngày đầu, bông như viên kẹo tròn; sau 2–3 ngày, các lớp cánh ngoài tách dần lộ tâm; cuối cùng bông xòe rộng, cánh mỏng trong suốt dưới ánh sáng. Nhiều người thích chụp ảnh mao lương ở giai đoạn giữa – lúc bông vừa hé, nhiều lớp cánh đẹp nhất.</p>'''),
     ],
     faq=[
         ('Hoa mao lương là hoa gì?', 'Mao lương (ranunculus) là hoa trồng từ củ, bông tròn nhiều lớp cánh mỏng; thường bị nhầm với hồng hay mẫu đơn mini.'),

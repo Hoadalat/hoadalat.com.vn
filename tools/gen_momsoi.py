@@ -67,6 +67,22 @@ A = dict(
 <li><strong>Kệ hoa chúc mừng:</strong> mõm sói nhiều màu tạo đường thẳng đứng nổi bật.</li>
 </ul>
 <p>Hướng dẫn chung: <a href="/cach-chon-hoa-tuoi-lau/">Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn</a>.</p>'''),
+        ('dip-dung', 'Dùng mõm sói cho dịp nào và cách chọn màu', '''
+<table>
+<tr><th>Dịp</th><th>Gợi ý màu và cách dùng</th></tr>
+<tr><td>Tết</td><td>Mõm sói đỏ, vàng, cam làm cành cao trong bình lay ơn – cúc</td></tr>
+<tr><td>Cưới</td><td>Mõm sói bông kép trắng, kem, hồng phấn phối hồng, cát tường</td></tr>
+<tr><td>Khai trương, chúc mừng</td><td>Nhiều màu rực rỡ trên kệ hoa, tạo đường thẳng đứng</td></tr>
+<tr><td>Bàn tiệc</td><td>Cắt ngắn cành, cắm bình thấp cùng hoa nhỏ</td></tr>
+</table>
+<h3>Mõm sói và lay ơn khác nhau thế nào?</h3>
+<p>Cả hai đều là hoa “dạng ngọn giáo”, nở từ dưới lên trên. Lay ơn bông to, cánh mỏng, cành cứng, phổ biến dịp Tết; mõm sói bông nhỏ, xếp dày, cành mềm hơn, nhiều màu pastel và hợp bó hoa hiện đại. Trong một bình, có thể dùng lay ơn làm trục chính và mõm sói làm các cành phụ mềm mại hơn.</p>
+<h3>Bảo quản mõm sói khi chưa cắm</h3>
+<ul>
+<li>Dựng đứng bó hoa trong xô nước mát, nơi tối – tránh để nằm vì ngọn sẽ cong lên.</li>
+<li>Giữ xa trái cây, rau củ chín trong bếp.</li>
+<li>Khi cắm, cắt lại gốc và tỉa lá; ngọn cong nhẹ có thể tận dụng cho bình dáng tự nhiên.</li>
+</ul>'''),
     ],
     faq=[
         ('Vì sao gọi là hoa mõm sói?', 'Vì khi bóp nhẹ hai bên bông, cánh hoa mở ra như cái miệng con vật đang há; tên tiếng Anh snapdragon cũng có nghĩa tương tự.'),

@@ -55,6 +55,22 @@ A = dict(
 <li><strong>Vận chuyển:</strong> bông thược dược dễ dập; bọc từng bông, xếp không đè.</li>
 </ul>
 <p>Xem thêm: <a href="/hoa-tet-da-lat-2027/">Hoa Tết Đà Lạt 2027</a>, <a href="/hoa-cuc-da-lat/">Hoa cúc Đà Lạt</a>.</p>'''),
+        ('thuoc-duoc-tet', 'Thược dược trong mâm hoa Tết miền Bắc và cách chưng', '''
+<p>Ở nhiều gia đình miền Bắc, thược dược là loài hoa gắn với ký ức Tết xưa: những chậu thược dược đỏ, vàng bày ở hiên nhà, những bình thược dược cắm cùng lay ơn trên bàn thờ. Ngày nay, thược dược chậu từ các vùng trồng hoa vẫn được bán nhiều dịp Tết, còn thược dược cắt cành từ Đà Lạt xuất hiện ở shop hoa với các dạng bông mới lạ.</p>
+<h3>Gợi ý chưng thược dược ngày Tết</h3>
+<ul>
+<li><strong>Chậu đôi trước cửa:</strong> hai chậu thược dược cùng màu đặt đối xứng – đơn giản mà rộn ràng.</li>
+<li><strong>Bình bàn thờ:</strong> thược dược đỏ hoặc vàng phối lay ơn; chọn bông nở 3/4, cắm sát ngày (mùng 1) vì thược dược cắt cành không quá bền.</li>
+<li><strong>Bình bàn trà:</strong> thược dược pompon nhỏ phối cúc chùm, cẩm chướng – bình thấp, tròn.</li>
+</ul>
+<h3>Thược dược cắt cành khác thược dược chậu thế nào?</h3>
+<table>
+<tr><th></th><th>Cắt cành</th><th>Chậu</th></tr>
+<tr><td>Độ bền</td><td>Khoảng 4–6 ngày</td><td>Vài tuần nếu chăm đủ nắng, nước</td></tr>
+<tr><td>Dạng bông</td><td>Nhiều dạng mới (pompon, cánh nhọn, bông to)</td><td>Phổ biến bông kép truyền thống</td></tr>
+<tr><td>Chăm</td><td>Thay nước, cắt gốc thường xuyên</td><td>Nắng nhiều, tưới đều, ngắt hoa tàn</td></tr>
+</table>
+<p>Nếu muốn thược dược đẹp suốt mấy ngày Tết, cách thực tế là dùng chậu cho không gian ngoài hiên và chỉ dùng thược dược cắt cành cho những bình chưng đúng ngày.</p>'''),
     ],
     faq=[
         ('Thược dược cắm bình được bao lâu?', 'Thường khoảng 4–6 ngày; chọn bông đã nở gần trọn, cắt gốc, thay nước thường xuyên và để nơi mát.'),

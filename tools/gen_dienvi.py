@@ -48,6 +48,23 @@ A = dict(
 <li>Diên vĩ cắm đơn trong lọ thủy tinh cao: tối giản kiểu Nhật.</li>
 </ul>
 <p>Xem thêm: <a href="/cach-chon-hoa-tuoi-lau/">Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn</a>.</p>'''),
+        ('chon-theo-dip', 'Dùng diên vĩ khi nào, phối thế nào cho đẹp', '''
+<p>Vì nở nhanh và chỉ đẹp vài ngày, diên vĩ hợp nhất với những dịp có ngày giờ cụ thể: buổi lễ, tiệc, chụp ảnh, tặng hoa trong ngày. Một vài gợi ý:</p>
+<table>
+<tr><th>Dịp</th><th>Cách dùng</th></tr>
+<tr><td>Tặng thầy cô (20/11)</td><td>Bó diên vĩ tím xanh phối cúc vàng – màu tương phản, gợi trí tuệ, niềm tin</td></tr>
+<tr><td>Tiệc, bàn tiệc</td><td>Bình thấp diên vĩ + baby, mua nụ lên màu trước 1 ngày</td></tr>
+<tr><td>Trang trí phong cách Nhật, tối giản</td><td>1–3 cành diên vĩ trong lọ gốm, kèm lá dài</td></tr>
+<tr><td>Hoa cưới</td><td>Diên vĩ trắng phối hồng trắng, cát tường – làm sát giờ</td></tr>
+</table>
+<h3>Bảo quản diên vĩ khi chưa dùng</h3>
+<ul>
+<li>Để nguyên bó nụ trong xô nước mát, nơi tối và mát nhất trong nhà – làm chậm tốc độ nở.</li>
+<li>Khoảng 12–24 giờ trước khi cần, đưa ra chỗ sáng ấm hơn để nụ bắt đầu bung.</li>
+<li>Không để nụ diên vĩ khô ngoài không khí – nụ có thể không bao giờ nở.</li>
+</ul>
+<h3>Phân biệt diên vĩ và lan</h3>
+<p>Diên vĩ đôi khi bị gọi nhầm là “lan tím”. Dễ nhận biết: diên vĩ có lá dài thẳng như lưỡi kiếm mọc từ gốc, hoa có ba cánh rủ xuống và ba cánh dựng lên; lan có lá dày, hoa có một cánh môi đặc trưng.</p>'''),
     ],
     faq=[
         ('Diên vĩ cắm bình được bao lâu?', 'Thường khoảng 3–5 ngày; diên vĩ nở rất nhanh, để nơi mát sẽ kéo dài hơn.'),

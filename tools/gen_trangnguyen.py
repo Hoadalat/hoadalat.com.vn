@@ -53,6 +53,23 @@ A = dict(
 <li><strong>Vận chuyển:</strong> bọc giấy, tránh gió lạnh và nắng nóng; về nhà tháo bọc ngay.</li>
 </ul>
 <p>Xem thêm: <a href="/hoa-chau-da-lat/">Hoa chậu Đà Lạt</a>, <a href="/festival-hoa-da-lat-2026/">Festival Hoa Đà Lạt 2026</a>.</p>'''),
+        ('trang-tri', 'Trang trí Noel và Tết với trạng nguyên', '''
+<p>Trạng nguyên là một trong ít loài cây chậu “dùng được hai lần” trong mùa cuối năm: đỏ rực cho Giáng sinh, rồi vẫn đẹp đến Tết nếu chăm đúng. Một số gợi ý bày trí:</p>
+<table>
+<tr><th>Vị trí</th><th>Gợi ý</th></tr>
+<tr><td>Cạnh cây thông Noel</td><td>2–3 chậu đỏ xếp bậc, lót khăn trắng hoặc giỏ mây</td></tr>
+<tr><td>Bàn ăn, bàn trà</td><td>Chậu mini đỏ, kem; đặt xa mép bàn để trẻ nhỏ không với tới</td></tr>
+<tr><td>Hiên, lối vào</td><td>Hàng chậu đỏ – nhưng tránh nắng gắt trưa và gió lùa lạnh</td></tr>
+<tr><td>Văn phòng</td><td>Chậu hồng, kem cho cảm giác nhẹ nhàng; không đặt sát cửa gió điều hòa</td></tr>
+</table>
+<h3>Chuyển từ Noel sang Tết</h3>
+<ul>
+<li>Sau Noel, kiểm tra lá: ngắt lá vàng, lá bắc héo; giữ chậu ở nơi sáng nhất trong nhà.</li>
+<li>Tưới vừa đủ, không để chậu đứng nước trong đĩa lót suốt kỳ nghỉ.</li>
+<li>Nếu đi vắng vài ngày dịp Tết Dương lịch, tưới đẫm trước khi đi và để chậu ở nơi mát, có ánh sáng, tránh gió.</li>
+</ul>
+<h3>Mua trạng nguyên ở đâu, lúc nào?</h3>
+<p>Trạng nguyên chậu thường có nhiều từ khoảng tháng 11 đến hết Tết, bán ở vườn hoa chậu, chợ hoa, cửa hàng cây cảnh. Mua sớm trong tháng 12 thường có nhiều lựa chọn chậu đẹp; khi mua, nhớ nhìn hoa thật ở giữa còn chặt để cây giữ được lâu đến Tết.</p>'''),
     ],
     faq=[
         ('Phần đỏ của trạng nguyên có phải là hoa không?', 'Không. Phần đỏ là lá bắc; hoa thật rất nhỏ, màu vàng xanh, nằm ở giữa.'),
