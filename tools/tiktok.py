@@ -16,33 +16,33 @@ W, H, FPS = 1080, 1920, 30
 # mỗi thẻ: (số/nhãn nhỏ, tiêu đề, dòng phụ, (kiểu hình, màu1, màu2), giây)
 VIDEOS = {
     'meo-giu-hoa-tuoi-lau': [
-        ('Mẹo hay', 'Hoa mua về 2 ngày đã héo?', '6 mẹo giữ hoa cắt cành tươi lâu', ('vase', '#e46a8f', '#f0d36a'), 2.8),
+        ('Mẹo hay', 'Hoa mua về 2 ngày đã héo?', '6 mẹo giữ hoa cắt cành tươi lâu', ('ranunculus', '#f08a8a', '#f3c6d3'), 2.8),
         ('Mẹo 1', 'Rửa sạch bình', 'Vi khuẩn trong bình bẩn làm tắc cuống, hoa héo rất nhanh', ('vase', '#8fb8d8', '#e46a8f'), 3.4),
         ('Mẹo 2', 'Tỉa lá dưới mực nước', 'Lá ngâm nước sẽ thối và nuôi vi khuẩn', ('lisianthus', '#8b6bb8', '#f2d7e6'), 3.4),
         ('Mẹo 3', 'Cắt vát gốc khoảng 2 cm', 'Với hoa hồng, cắt ngay trong chậu nước để bọt khí không lọt vào cuống', ('rose', '#c2385f', '#7d1e3c'), 3.8),
         ('Mẹo 4', 'Thay nước 2–3 ngày một lần', 'Mỗi lần thay, rửa bình và cắt lại gốc một chút', ('carnation', '#e46a8f', '#c2385f'), 3.4),
         ('Mẹo 5', 'Để xa trái cây chín', 'Trái cây chín tỏa khí ethylene làm hoa nhanh già, nụ khó nở', ('lily', '#f3c6d3', '#c2385f'), 3.6),
         ('Mẹo 6', 'Bỏ aspirin, đồng xu vào bình?', 'Không có tác dụng. Gói dưỡng hoa mới thật sự giúp hoa bền', ('gerbera', '#f08a3c', '#e2b340'), 3.8),
-        ('', 'Lưu lại để dùng nhé!', 'Hướng dẫn đầy đủ tại hoadalat.com.vn', ('bouquet', '#c2385f', '#8b6bb8'), 3.2),
+        ('', 'Lưu lại để dùng nhé!', 'Hướng dẫn đầy đủ tại hoadalat.com.vn', ('baby', '#ffffff', '#9fb3a6'), 3.2),
     ],
     'lich-mua-hoa-tet-2027': [
-        ('Tết Đinh Mùi', 'Tết 2027 mua hoa ngày nào cho bền?', 'Lịch mua hoa Tết từ vựa hoa Đà Lạt', ('bouquet', '#d8324a', '#e9b93a'), 2.8),
+        ('Tết Đinh Mùi', 'Tết 2027 mua hoa ngày nào cho bền?', 'Lịch mua hoa Tết từ vựa hoa Đà Lạt', ('cymbidium', '#e9c74a', '#b0305a'), 2.8),
         ('Ghi nhớ', 'Mùng 1 Tết: thứ Bảy 6/2/2027', 'Năm nay không có 30 Tết – 29 tháng Chạp (5/2) là tất niên', ('calendar', '#c2385f', '#e2b340'), 3.8),
         ('Hoa chậu', 'Lan hồ điệp, địa lan: chọn sớm', 'Đặt khi còn nhiều lựa chọn, hỏi kỹ độ nở – địa lan có năm nở sớm hơn Tết', ('orchid', '#f2d7e6', '#c2385f'), 4.0),
         ('Hoa cắt cành', 'Mua 26 – 28 tháng Chạp', 'Tức 2 – 4/2/2027. Chọn hoa còn nụ để chưng qua mùng', ('vase', '#d8324a', '#e9b93a'), 3.8),
         ('Lay ơn', 'Chọn cành vài nụ dưới đã hé màu', 'Ngắt bông héo phía dưới để nụ trên tiếp tục nở', ('spike', '#d8324a', '#f3c6d3'), 3.6),
         ('Lily', 'Mua khi nụ còn khép hoặc vừa hé', 'Tỉa nhị phấn khi hoa vừa nở để phấn không bám áo, khăn bàn', ('lily', '#f3c6d3', '#c2385f'), 3.8),
         ('Cúc', 'Bền, giá dễ chịu', 'Loại hoa trồng nhiều nhất Đà Lạt, hợp cắm bình lâu ngày', ('chrys', '#f0d36a', '#e9b93a'), 3.4),
-        ('', 'Lưu lại cho Tết này nhé!', 'Xem đầy đủ tại hoadalat.com.vn', ('bouquet', '#c2385f', '#8b6bb8'), 3.2),
+        ('', 'Lưu lại cho Tết này nhé!', 'Xem đầy đủ tại hoadalat.com.vn', ('box', '#d8324a', '#e9b93a'), 3.2),
     ],
     'festival-hoa-da-lat-2026': [
-        ('20/12 – 3/1', 'Festival Hoa Đà Lạt 2026', 'Những mốc người mê hoa đừng bỏ lỡ', ('bouquet', '#c2385f', '#8b6bb8'), 2.8),
+        ('20/12 – 3/1', 'Festival Hoa Đà Lạt 2026', 'Những mốc người mê hoa đừng bỏ lỡ', ('dahlia', '#e2507a', '#f3c6d3'), 2.8),
         ('Khai mạc', 'Tối 20/12/2026', 'Quảng trường Lâm Viên', ('sunflower', '#e2b340', '#7a4a1e'), 3.2),
         ('Đường hoa', 'Không gian hoa quanh hồ Xuân Hương', 'Từ 17/12/2026 đến 3/1/2027', ('hydrangea', '#8fb8d8', '#b9a3d6'), 3.6),
         ('Đi sớm kẻo lỡ', 'Triển lãm lan hồ điệp', 'Chỉ đến 23/12, tại Trường Cao đẳng Đà Lạt', ('orchid', '#f2d7e6', '#c2385f'), 3.8),
         ('Mua hoa', 'Phiên chợ Rau – Hoa', '24/12 – 3/1, Quảng trường Lâm Viên và đường Hồ Tùng Mậu', ('basket', '#c2385f', '#e2b340'), 3.8),
         ('Bế mạc', 'Chào năm mới 2027', 'Tối 31/12, Quảng trường Lâm Viên', ('tulip', '#d8324a', '#f3c6d3'), 3.2),
-        ('', 'Giờ mở cửa nên kiểm tra lại tại chỗ', 'Lịch chi tiết và cách mua hoa mang về: hoadalat.com.vn', ('bouquet', '#d8324a', '#e9b93a'), 3.4),
+        ('', 'Giờ mở cửa nên kiểm tra lại tại chỗ', 'Lịch chi tiết và cách mua hoa mang về: hoadalat.com.vn', ('pansy', '#8b6bb8', '#e9c74a'), 3.4),
     ],
 }
 
@@ -84,26 +84,28 @@ async def shots(name, cards):
     return d
 
 
+XF = 0.35  # giây mờ chồng giữa hai thẻ
+
+
 def encode(name, cards, d):
-    parts = []
+    """Một lần mã hóa cho cả video: các thẻ mờ chồng sang nhau, khung đầu tiên hiện ngay (không màn đen)."""
+    args, fl = ['ffmpeg', '-y', '-loglevel', 'error'], []
     for i, c in enumerate(cards):
-        dur = c[4]
-        fo = dur - 0.25
-        tmp = os.path.join(d, '%02d.tmp.mp4' % i)
-        out = os.path.join(d, '%02d.mp4' % i)
-        vf = 'format=yuv420p,loop=-1:1,trim=duration=%.2f,fade=t=in:st=0:d=0.25,fade=t=out:st=%.2f:d=0.25,setpts=PTS-STARTPTS' % (dur, fo)
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(d, '%02d.png' % i),
-                        '-vf', vf, '-r', str(FPS), '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', tmp], check=True)
-        os.replace(tmp, out)
-        parts.append(out)
-    lst = os.path.join(d, 'list.txt')
-    open(lst, 'w').write(''.join("file '%s'\n" % p for p in parts))
-    silent = os.path.join(d, 'v.mp4')
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', silent], check=True)
+        args += ['-framerate', str(FPS), '-i', os.path.join(d, '%02d.png' % i)]
+        fl.append('[%d:v]format=yuv420p,loop=-1:1,trim=duration=%.2f,setpts=PTS-STARTPTS,fps=%d[s%d]' % (i, c[4], FPS, i))
+    prev, off = 's0', 0.0
+    for i in range(1, len(cards)):
+        off += cards[i - 1][4] - XF
+        fl.append('[%s][s%d]xfade=transition=fade:duration=%.2f:offset=%.2f[x%d]' % (prev, i, XF, off, i))
+        prev = 'x%d' % i
     final = os.path.join(OUT, name + '.mp4')
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo',
-                    '-c:v', 'copy', '-c:a', 'aac', '-shortest', '-movflags', '+faststart', final + '.tmp.mp4'], check=True)
-    os.replace(final + '.tmp.mp4', final)
+    tmp = final + '.tmp.mp4'
+    args += ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-filter_complex', ';'.join(fl),
+             '-map', '[%s]' % prev, '-map', '%d:a' % len(cards), '-shortest',
+             '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', str(FPS),
+             '-c:a', 'aac', '-movflags', '+faststart', tmp]
+    subprocess.run(args, check=True)
+    os.replace(tmp, final)
     return final
 
 
