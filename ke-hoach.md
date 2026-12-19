@@ -58,6 +58,11 @@
   - [ ] la-phu-cam-hoa-da-lat – Lá phụ cắm hoa Đà Lạt (lá bạc, dương xỉ, bạch đàn…)
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
+## Giao diện (từ 19/12/2026)
+- Trang chủ dựng bằng `python3 tools/home.py` (tự đọc mọi bài trong site/, KHÔNG cần sửa sites/hoadalat.json nữa). Lệnh cũ `tools/build.py sites/hoadalat.json` cũng tự gọi home.py.
+- Bài mới: thêm 1 dòng vào `tools/catalog.py` (slug: tên ngắn, tên khoa học, kiểu hình minh họa trong tools/flora.py, 2 màu, nhóm) để có hình minh họa và vào đúng nhóm; rồi chạy build_article như cũ, sau đó `python3 tools/home.py`.
+- Dựng lại toàn bộ: `python3 tools/rebuild_all.py`.
+
 ## Chuẩn chất lượng bài (anh Tuấn yêu cầu 19/12/2026)
 - Bài phải dài, kỹ, không quá ngắn: tối thiểu khoảng 1.800–2.000 từ nội dung, bài trụ/theo mùa 2.500+ (đếm chữ trong <main>), có bảng so sánh, mục lục, hỏi đáp 6 câu, nguồn đầy đủ.
 

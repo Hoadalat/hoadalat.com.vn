@@ -355,6 +355,14 @@ def main():
     D = site["domain"].rstrip("/")
     out = a.out or os.path.join(os.path.dirname(os.path.abspath(a.site)), "dist")
     os.makedirs(out, exist_ok=True)
+    if "hoadalat.com.vn" in D:
+        # hoadalat.com.vn dùng giao diện riêng (tools/home.py) từ 12/2026: trang chủ tự lấy danh sách bài từ site/.
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import home, shutil
+        n = home.home()
+        shutil.copy(os.path.join(home.ROOT, "index.html"), os.path.join(out, "index.html"))
+        print("hoadalat: dựng trang chủ bằng tools/home.py (%d bài) – không dùng mẫu chung." % n)
+        return
     ok = True
     print("Kiểm tra SEO:")
     for c in site["langs"]:
