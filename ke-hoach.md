@@ -51,6 +51,11 @@
   - [x] gui-hoa-da-lat-di-xa – Cách gửi và vận chuyển hoa Đà Lạt đi xa
   - [x] cach-cam-binh-hoa-tet – Cách cắm bình hoa Tết bằng hoa Đà Lạt
   - [x] hoa-pang-xe-da-lat – Hoa păng-xê (pansy) Đà Lạt
+  - [ ] lan-vu-nu-da-lat – Lan vũ nữ Đà Lạt – Lâm Đồng
+  - [ ] cuc-mam-xoi-da-lat – Cúc mâm xôi chậu chưng Tết
+  - [ ] hoa-cuoi-da-lat – Chọn hoa cưới bằng hoa Đà Lạt (hoa cầm tay, hoa trang trí)
+  - [ ] y-nghia-mau-hoa – Ý nghĩa màu hoa khi tặng (tránh nhầm, theo dịp)
+  - [ ] la-phu-cam-hoa-da-lat – Lá phụ cắm hoa Đà Lạt (lá bạc, dương xỉ, bạch đàn…)
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
 ## Chuẩn chất lượng bài (anh Tuấn yêu cầu 19/12/2026)
