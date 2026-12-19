@@ -49,8 +49,8 @@
   - [x] cho-hoa-da-lat – Chợ hoa Đà Lạt: mua hoa ở đâu
   - [x] lang-hoa-da-lat – Làng hoa Đà Lạt (Thái Phiên, Vạn Thành, Hà Đông…)
   - [x] gui-hoa-da-lat-di-xa – Cách gửi và vận chuyển hoa Đà Lạt đi xa
-  - [ ] cach-cam-binh-hoa-tet – Cách cắm bình hoa Tết bằng hoa Đà Lạt
-  - [ ] hoa-pang-xe-da-lat – Hoa păng-xê (pansy) Đà Lạt
+  - [x] cach-cam-binh-hoa-tet – Cách cắm bình hoa Tết bằng hoa Đà Lạt
+  - [x] hoa-pang-xe-da-lat – Hoa păng-xê (pansy) Đà Lạt
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
 ## Chuẩn chất lượng bài (anh Tuấn yêu cầu 19/12/2026)
