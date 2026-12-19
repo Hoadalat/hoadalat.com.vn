@@ -2,7 +2,8 @@
 import glob, importlib, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from article import build_article, refresh_sitemap, check_links
-import home
+import home, og
+og.main([])  # tạo ảnh chia sẻ còn thiếu cho bài mới
 n = 0
 for p in sorted(glob.glob(os.path.join(os.path.dirname(__file__), 'gen_*.py'))):
     m = importlib.import_module(os.path.basename(p)[:-3])

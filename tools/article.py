@@ -74,11 +74,12 @@ def build_article(a):
                 e(h), fig(s), e(title), e(arts.get(s, ('', ''))[1]))
     from flora import flower
     plate = '<figure class="plate">%s<b>%s</b>%s</figure>' % (flower(kind, c1, c2, '', name), e(name), ('<i>%s</i>' % e(latin)) if latin else '')
+    img = D + ('/og/%s.png' % a['slug'] if os.path.exists(os.path.join(ROOT, 'og', a['slug'] + '.png')) else '/og.png')
     date = datetime.date.fromisoformat(a.get('modified', a['date'])).strftime('%d/%m/%Y')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "@id": url + "#article", "headline": a['h1'], "description": a['desc'],
          "inLanguage": "vi", "datePublished": a['date'], "dateModified": a.get('modified', a['date']),
-         "image": D + "/og.png", "mainEntityOfPage": url,
+         "image": img, "mainEntityOfPage": url,
          "author": {"@type": "Organization", "name": "hoadalat.com.vn", "url": D + "/"},
          "publisher": {"@type": "Organization", "@id": D + "/#org", "name": "hoadalat.com.vn", "logo": {"@type": "ImageObject", "url": D + "/logo.png"}}},
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -92,7 +93,7 @@ def build_article(a):
     out = f"""<!DOCTYPE html>
 <html lang="vi">
 <head>
-{home.head(a['title'], a['desc'], url, 'article', extra)}
+{home.head(a['title'], a['desc'], url, 'article', extra, img)}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{home.CSS}{ART_CSS}</style>
 </head>

@@ -61,7 +61,8 @@
 ## Giao diện (từ 19/12/2026)
 - Trang chủ dựng bằng `python3 tools/home.py` (tự đọc mọi bài trong site/, KHÔNG cần sửa sites/hoadalat.json nữa). Lệnh cũ `tools/build.py sites/hoadalat.json` cũng tự gọi home.py.
 - Bài mới: thêm 1 dòng vào `tools/catalog.py` (slug: tên ngắn, tên khoa học, kiểu hình minh họa trong tools/flora.py, 2 màu, nhóm) để có hình minh họa và vào đúng nhóm; rồi chạy build_article như cũ, sau đó `python3 tools/home.py`.
-- Dựng lại toàn bộ: `python3 tools/rebuild_all.py`.
+- Ảnh chia sẻ riêng từng bài: `python3 tools/og.py <slug>` (ghi site/og/<slug>.png) TRƯỚC khi build_article để thẻ og:image trỏ đúng ảnh; cần playwright (`pip install --break-system-packages playwright && python3 -m playwright install chromium` nếu máy chưa có Chrome).
+- Dựng lại toàn bộ: `python3 tools/rebuild_all.py` (tự tạo ảnh chia sẻ còn thiếu).
 
 ## Chuẩn chất lượng bài (anh Tuấn yêu cầu 19/12/2026)
 - Bài phải dài, kỹ, không quá ngắn: tối thiểu khoảng 1.800–2.000 từ nội dung, bài trụ/theo mùa 2.500+ (đếm chữ trong <main>), có bảng so sánh, mục lục, hỏi đáp 6 câu, nguồn đầy đủ.

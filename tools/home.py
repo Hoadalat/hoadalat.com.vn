@@ -242,7 +242,8 @@ FAQ = [
 ]
 
 
-def head(title, desc, url, ogtype='website', extra=''):
+def head(title, desc, url, ogtype='website', extra='', image=None):
+    image = image or D + '/og.png'
     return f'''<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
@@ -252,8 +253,8 @@ def head(title, desc, url, ogtype='website', extra=''):
 <meta property="og:type" content="{ogtype}"><meta property="og:url" content="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:locale" content="vi_VN"><meta property="og:site_name" content="hoadalat.com.vn">
-<meta property="og:image" content="{D}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{D}/og.png">
+<meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{image}">
 <meta name="theme-color" content="#163828"><link rel="icon" href="/logo.png"><link rel="apple-touch-icon" href="/logo.png">
 <link rel="preload" href="/fonts/playfair-display-vietnamese-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>{extra}'''
