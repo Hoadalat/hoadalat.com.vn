@@ -24,9 +24,9 @@
   - [x] hoa-lay-on-da-lat – Hoa lay ơn Đà Lạt
   - [x] lan-ho-diep-da-lat – Lan hồ điệp Đà Lạt
   - [x] dia-lan-da-lat – Địa lan Đà Lạt
-  - [ ] hoa-cam-chuong-da-lat – Hoa cẩm chướng Đà Lạt
-  - [ ] hoa-dong-tien-da-lat – Hoa đồng tiền Đà Lạt
-  - [ ] hoa-cat-tuong-da-lat – Hoa cát tường Đà Lạt
+  - [x] hoa-cam-chuong-da-lat – Hoa cẩm chướng Đà Lạt
+  - [x] hoa-dong-tien-da-lat – Hoa đồng tiền Đà Lạt
+  - [x] hoa-cat-tuong-da-lat – Hoa cát tường Đà Lạt
   - [ ] hoa-cam-tu-cau-da-lat – Hoa cẩm tú cầu Đà Lạt
   - [ ] hoa-baby-da-lat – Hoa baby (bi) Đà Lạt
   - [ ] hoa-chau-da-lat – Hoa chậu Đà Lạt (cúc chậu, lily chậu, hoa chậu mini)
