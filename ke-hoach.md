@@ -21,9 +21,9 @@
   - [x] hoa-cuc-da-lat – Hoa cúc Đà Lạt (cúc lưới, cúc mai, cúc chùm…)
   - [x] hoa-lily-da-lat – Hoa lily (ly) Đà Lạt
   - [x] festival-hoa-da-lat-2026 – Festival Hoa Đà Lạt 2026 (bài theo mùa, anh Tuấn yêu cầu 19/12/2026)
-  - [ ] hoa-lay-on-da-lat – Hoa lay ơn Đà Lạt
-  - [ ] lan-ho-diep-da-lat – Lan hồ điệp Đà Lạt
-  - [ ] dia-lan-da-lat – Địa lan Đà Lạt
+  - [x] hoa-lay-on-da-lat – Hoa lay ơn Đà Lạt
+  - [x] lan-ho-diep-da-lat – Lan hồ điệp Đà Lạt
+  - [x] dia-lan-da-lat – Địa lan Đà Lạt
   - [ ] hoa-cam-chuong-da-lat – Hoa cẩm chướng Đà Lạt
   - [ ] hoa-dong-tien-da-lat – Hoa đồng tiền Đà Lạt
   - [ ] hoa-cat-tuong-da-lat – Hoa cát tường Đà Lạt
@@ -31,10 +31,30 @@
   - [ ] hoa-baby-da-lat – Hoa baby (bi) Đà Lạt
   - [ ] hoa-chau-da-lat – Hoa chậu Đà Lạt (cúc chậu, lily chậu, hoa chậu mini)
   - [ ] lich-hoa-da-lat-theo-thang – Lịch hoa Đà Lạt theo tháng (loại nào đẹp, nhiều hàng vào tháng nào)
+  - [ ] mua-hoa-da-lat-si – Mua hoa Đà Lạt sỉ: quy cách bó, cách đặt hàng và gửi xe
+  - [ ] hoa-huong-duong-da-lat – Hoa hướng dương Đà Lạt
+  - [ ] hoa-rum-da-lat – Hoa rum (calla) Đà Lạt
+  - [ ] hoa-salem-da-lat – Hoa salem (limonium) Đà Lạt
+  - [ ] hoa-thach-thao-da-lat – Hoa thạch thảo Đà Lạt
+  - [ ] hoa-tulip-da-lat – Hoa tulip Đà Lạt
+  - [ ] hoa-mom-soi-da-lat – Hoa mõm sói Đà Lạt
+  - [ ] sen-da-da-lat – Sen đá Đà Lạt
+  - [ ] hoa-lavender-da-lat – Hoa oải hương (lavender) Đà Lạt
+  - [ ] hoa-trang-nguyen-da-lat – Hoa trạng nguyên Đà Lạt
+  - [ ] hoa-thuoc-duoc-da-lat – Hoa thược dược Đà Lạt
+  - [ ] hoa-hong-mon-da-lat – Hoa hồng môn Lâm Đồng
+  - [ ] hoa-dien-vi-da-lat – Hoa diên vĩ (iris) Đà Lạt
+  - [ ] hoa-mao-luong-da-lat – Hoa mao lương (ranunculus) Đà Lạt
+  - [ ] hoa-bat-tu-da-lat – Hoa bất tử và hoa khô Đà Lạt
+  - [ ] cho-hoa-da-lat – Chợ hoa Đà Lạt: mua hoa ở đâu
+  - [ ] lang-hoa-da-lat – Làng hoa Đà Lạt (Thái Phiên, Vạn Thành, Hà Đông…)
+  - [ ] gui-hoa-da-lat-di-xa – Cách gửi và vận chuyển hoa Đà Lạt đi xa
+  - [ ] cach-cam-binh-hoa-tet – Cách cắm bình hoa Tết bằng hoa Đà Lạt
+  - [ ] hoa-pang-xe-da-lat – Hoa păng-xê (pansy) Đà Lạt
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
 ## Chuẩn chất lượng bài (anh Tuấn yêu cầu 19/12/2026)
-- Bài phải dài, kỹ, không quá ngắn: tối thiểu khoảng 2.500 từ nội dung (đếm chữ trong <main>), có bảng so sánh, mục lục, hỏi đáp 6 câu, nguồn đầy đủ.
+- Bài phải dài, kỹ, không quá ngắn: tối thiểu khoảng 1.800–2.000 từ nội dung, bài trụ/theo mùa 2.500+ (đếm chữ trong <main>), có bảng so sánh, mục lục, hỏi đáp 6 câu, nguồn đầy đủ.
 
 ## Việc chờ anh Tuấn
 - Email riêng cho dự án → tài khoản GitHub riêng → repo + Cloudflare Pages.
