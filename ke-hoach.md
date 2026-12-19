@@ -46,9 +46,9 @@
   - [x] hoa-dien-vi-da-lat – Hoa diên vĩ (iris) Đà Lạt
   - [x] hoa-mao-luong-da-lat – Hoa mao lương (ranunculus) Đà Lạt
   - [x] hoa-bat-tu-da-lat – Hoa bất tử và hoa khô Đà Lạt
-  - [ ] cho-hoa-da-lat – Chợ hoa Đà Lạt: mua hoa ở đâu
-  - [ ] lang-hoa-da-lat – Làng hoa Đà Lạt (Thái Phiên, Vạn Thành, Hà Đông…)
-  - [ ] gui-hoa-da-lat-di-xa – Cách gửi và vận chuyển hoa Đà Lạt đi xa
+  - [x] cho-hoa-da-lat – Chợ hoa Đà Lạt: mua hoa ở đâu
+  - [x] lang-hoa-da-lat – Làng hoa Đà Lạt (Thái Phiên, Vạn Thành, Hà Đông…)
+  - [x] gui-hoa-da-lat-di-xa – Cách gửi và vận chuyển hoa Đà Lạt đi xa
   - [ ] cach-cam-binh-hoa-tet – Cách cắm bình hoa Tết bằng hoa Đà Lạt
   - [ ] hoa-pang-xe-da-lat – Hoa păng-xê (pansy) Đà Lạt
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
