@@ -151,7 +151,9 @@ def check_links():
     for p in glob.glob(os.path.join(ROOT, '**', 'index.html'), recursive=True):
         s = open(p, encoding='utf-8').read()
         for h in re.findall(r'href="(/[^"#?]*)', s):
-            if h.endswith(('.png', '.xml', '.txt', '.woff2')):
+            if '.' in h.rsplit('/', 1)[-1]:  # tệp tĩnh: chỉ kiểm tra tồn tại
+                if not os.path.exists(os.path.join(ROOT, h.strip('/'))):
+                    bad.append((os.path.relpath(p, ROOT), h))
                 continue
             t = os.path.join(ROOT, h.strip('/'), 'index.html') if not h.endswith('.html') else os.path.join(ROOT, h.strip('/'))
             if h != '/' and not os.path.exists(t):

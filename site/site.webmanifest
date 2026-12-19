@@ -1,0 +1,21 @@
+{
+ "name": "Cẩm nang Hoa Đà Lạt",
+ "short_name": "Hoa Đà Lạt",
+ "lang": "vi",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#eef2ec",
+ "theme_color": "#163828",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/logo.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

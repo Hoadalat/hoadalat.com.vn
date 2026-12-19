@@ -260,23 +260,49 @@ FAQ = [
 ]
 
 
-def head(title, desc, url, ogtype='website', extra='', image=None):
+def head(title, desc, url, ogtype='website', extra='', image=None, robots='index,follow,max-image-preview:large'):
     image = image or D + '/og.png'
     return f'''<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{robots}">
 <meta name="p:domain_verify" content="5766842db86e95fd2675dc15b19163c9">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="{ogtype}"><meta property="og:url" content="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:locale" content="vi_VN"><meta property="og:site_name" content="hoadalat.com.vn">
-<meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{image}">
-<meta name="theme-color" content="#163828"><link rel="icon" href="/logo.png"><link rel="apple-touch-icon" href="/logo.png">
+<meta name="theme-color" content="#163828"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/logo.png" type="image/png" sizes="512x512"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="hoadalat.com.vn" href="/feed.xml">
 <link rel="preload" href="/fonts/playfair-display-vietnamese-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>{extra}'''
+
+
+def feed(arts):
+    """site/feed.xml – RSS 20 bài mới nhất (ngày đăng lấy từ article:published_time), ảnh ghim dọc nếu có."""
+    import datetime
+    items = []
+    for s in arts:
+        p = open(os.path.join(ROOT, s, 'index.html'), encoding='utf-8').read()
+        m = re.search(r'article:published_time" content="([0-9-]+)"', p)
+        d = m.group(1) if m else '2026-12-13'
+        items.append((d, s))
+    items.sort(reverse=True)
+    out = []
+    for d, s in items[:20]:
+        h1, desc = arts[s][0], arts[s][1]
+        img = '/pin/%s.png' % s if os.path.exists(os.path.join(ROOT, 'pin', s + '.png')) else '/og/%s.png' % s
+        dt = datetime.datetime.strptime(d, '%Y-%m-%d').replace(hour=7)
+        out.append('<item><title>%s</title><link>%s/%s/</link><guid>%s/%s/</guid><pubDate>%s</pubDate><description>%s</description>'
+                   '<enclosure url="%s%s" type="image/png" length="0"/></item>'
+                   % (e(h1), D, s, D, s, dt.strftime('%a, %d %b %Y %H:%M:%S +0700'), e(desc), D, img))
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+           '<title>Cẩm nang Hoa Đà Lạt – hoadalat.com.vn</title><link>%s/</link><language>vi</language>'
+           '<description>Chọn hoa, chăm hoa, cắm hoa và mua hoa Đà Lạt.</description>'
+           '<atom:link href="%s/feed.xml" rel="self" type="application/rss+xml"/>%s</channel></rss>\n' % (D, D, ''.join(out)))
+    open(os.path.join(ROOT, 'feed.xml'), 'w', encoding='utf-8').write(xml)
 
 
 def home():
@@ -408,12 +434,12 @@ var d=Math.ceil((new Date(2027,1,6)-new Date())/864e5),t=document.getElementById
     page = page.replace('Hoa Tết Bính Ngọ… Đinh Mùi 2027', 'Hoa Tết 2027')
     open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(page)
     nf = f'''<!DOCTYPE html>
-<html lang="vi"><head>{head('Không tìm thấy trang | hoadalat', 'Trang bạn tìm không có trên hoadalat.com.vn.', D + '/404.html')}
-<meta name="robots" content="noindex"><style>{CSS}</style></head><body>{header('/')}
+<html lang="vi"><head>{head('Không tìm thấy trang | hoadalat', 'Trang bạn tìm không có trên hoadalat.com.vn.', D + '/', robots='noindex,follow')}<style>{CSS}</style></head><body>{header('/')}
 <main id="noi-dung"><section class="hero"><div class="wrap"><div><h1>Không tìm thấy trang</h1>
 <p class="intro">Đường dẫn có thể đã đổi. Về trang chủ để tìm loài hoa bạn cần.</p><a class="chip" href="/">Về trang chủ</a></div>
 <div>{flower('tulip', '#e0404f', '#f2a0a8')}</div></div></section></main>{footer()}{NAVJS}</body></html>'''
     open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(nf)
+    feed(arts)
     return len(arts)
 
 
