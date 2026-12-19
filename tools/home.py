@@ -131,6 +131,9 @@ footer a{color:#e9efe9;text-decoration:none}footer a:hover{color:var(--sun)}
 footer h2{font:600 1rem var(--sans);color:#fff;margin:0 0 10px}
 footer ul{list-style:none;margin:0;padding:0}footer li{margin:5px 0}
 .fbrand{font:700 1.4rem var(--serif);color:#fff}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0}.social li{margin:0}
+.social a{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 14px 6px 8px}
+.social a:hover{border-color:var(--sun)}.social svg{width:22px;height:22px;flex:none}
 .legal{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:18px;color:#9fb3a6}
 @media (max-width:860px){.fgrid{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -169,6 +172,21 @@ def articles():
     return out
 
 
+SOCIAL = [
+    ('Facebook', 'https://www.facebook.com/hoadalat.com.vn',
+     '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e9efe9"/><path d="M13.2 19v-6h2l.3-2.4h-2.3V9.2c0-.7.2-1.2 1.2-1.2h1.2V5.9c-.2 0-1-.1-1.8-.1-1.8 0-3 1.1-3 3.1v1.8h-2V13h2v6z" fill="#163828"/></svg>'),
+    ('TikTok', 'https://www.tiktok.com/@hoadalat.com.vn',
+     '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e9efe9"/><path d="M13.6 5.5h2c.2 1.5 1.1 2.5 2.6 2.7v2a5 5 0 0 1-2.6-.8v4.5a3.9 3.9 0 1 1-3.9-3.9h.4v2.1h-.4a1.8 1.8 0 1 0 1.9 1.8z" fill="#163828"/></svg>'),
+    ('Pinterest', 'https://www.pinterest.com/hoadalatcomvn/',
+     '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e9efe9"/><path d="M12.4 5.6c-3.6 0-5.4 2.6-5.4 4.7 0 1.3.5 2.4 1.5 2.8.2.1.3 0 .4-.2l.1-.6c0-.2 0-.3-.1-.4-.3-.4-.5-.9-.5-1.6 0-2.1 1.5-3.9 4-3.9 2.2 0 3.4 1.3 3.4 3.1 0 2.4-1 4.3-2.6 4.3-.9 0-1.5-.7-1.3-1.6.2-1 .7-2.2.7-2.9 0-.7-.4-1.2-1.1-1.2-.9 0-1.6.9-1.6 2.2 0 .8.3 1.3.3 1.3l-1.1 4.5c-.3 1.3 0 3-.1 3.1.1.1.2 0 .3-.1.1-.2 1-1.4 1.3-2.6l.5-2c.3.5 1 .9 1.8.9 2.4 0 4-2.2 4-5.1 0-2.2-1.9-4.3-4.6-4.3z" fill="#163828"/></svg>'),
+]
+
+
+def social_html():
+    return '<ul class="social" aria-label="Kênh của hoadalat.com.vn">%s</ul>' % ''.join(
+        '<li><a href="%s" target="_blank" rel="noopener">%s%s</a></li>' % (u, ic, n) for n, u, ic in SOCIAL)
+
+
 def footer():
     arts = articles()
     cols = ''
@@ -182,7 +200,7 @@ def footer():
             '<li><a href="/%s/">%s</a></li>' % (s, e(C[s][0])) for s in items if s in arts))
     flowers = ''.join('<li><a href="/%s/">%s</a></li>' % (s, e(C[s][0])) for s in C if C[s][5] == 'hoa' and s in arts)
     return ('<footer><div class="wrap"><div class="fgrid"><div><div class="fbrand">hoa đà lạt</div>'
-            '<p>Cẩm nang độc lập về hoa Đà Lạt – Lâm Đồng: chọn hoa, chăm hoa, cắm hoa và mua hoa. Trang không bán hàng; số liệu dẫn từ báo chí và cơ quan chuyên ngành, có ghi nguồn trong từng bài.</p></div>'
+            '<p>Cẩm nang độc lập về hoa Đà Lạt – Lâm Đồng: chọn hoa, chăm hoa, cắm hoa và mua hoa. Trang không bán hàng; số liệu dẫn từ báo chí và cơ quan chuyên ngành, có ghi nguồn trong từng bài.</p>' + social_html() + '</div>'
             '<div><h2>Hoa cắt cành</h2><ul style="columns:2;column-gap:16px">%s</ul></div>%s</div>'
             '<p class="legal">© 2026 hoadalat.com.vn · Nội dung tổng hợp và biên soạn lại từ nhiều nguồn, ghi rõ trong mỗi bài.</p></div></footer>'
             % (flowers, cols))
@@ -286,7 +304,7 @@ def home():
     title = 'Hoa Đà Lạt: cẩm nang chọn, chăm, cắm và mua hoa | hoadalat'
     desc = 'Cẩm nang hoa Đà Lạt: hơn 30 loài hoa từ hồng, cúc, lily đến lan hồ điệp; chọn hoa theo dịp, cách cắm, giữ hoa tươi, lịch hoa và nơi mua hoa sỉ, lẻ.'
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Organization", "@id": D + "/#org", "name": "hoadalat.com.vn", "url": D + "/", "logo": D + "/logo.png"},
+        {"@type": "Organization", "@id": D + "/#org", "name": "hoadalat.com.vn", "url": D + "/", "logo": D + "/logo.png", "sameAs": [u for _, u, _ in SOCIAL]},
         {"@type": "WebSite", "@id": D + "/#website", "url": D + "/", "name": "hoadalat.com.vn", "inLanguage": "vi", "publisher": {"@id": D + "/#org"}},
         {"@type": "WebPage", "@id": D + "/#page", "url": D + "/", "name": title, "description": desc, "inLanguage": "vi", "isPartOf": {"@id": D + "/#website"}},
         {"@type": "ItemList", "name": "Bài viết về hoa Đà Lạt", "itemListElement": [
