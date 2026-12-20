@@ -104,5 +104,5 @@ A = dict(
         ('Floralife – Leatherleaf care, handling & design', 'https://floralife.com/flowers/leatherleaf/'),
         ('Floral Management (SAF) qua NC State – Care and handling of cut greens', 'https://hortscans.ces.ncsu.edu/uploads/5/1/51dc5621ea1f4.pdf'),
     ],
-    related=[('Cách cắm bình hoa Tết', '/cach-cam-binh-hoa-tet/'), ('Hoa baby Đà Lạt', '/hoa-baby-da-lat/'), ('Hoa salem Đà Lạt', '/hoa-salem-da-lat/')],
+    related=[('Cách cắm bình hoa Tết', '/cach-cam-binh-hoa-tet/'), ('Hoa baby Đà Lạt', '/hoa-baby-da-lat/'), ('Hoa salem Đà Lạt', '/hoa-salem-da-lat/'), ('Cách cắm hoa bình thấp', '/cach-cam-hoa-binh-thap/')],
 )

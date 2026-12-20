@@ -59,7 +59,7 @@
   - [x] hoa-ban-tho-ngay-tet – Hoa bàn thờ ngày Tết: chọn loài, màu, cách cắm bình thờ bền qua mùng
   - [x] mai-dia-thao-chau-tet – Mai địa thảo chậu chưng Tết: chọn chậu, chăm sau Tết
   - [ ] hoa-valentine-tang-gi – Valentine 14/2 tặng hoa gì: chọn hoa Đà Lạt, bảo quản bó hoa
-  - [ ] cach-cam-hoa-binh-thap – Cách cắm hoa bình thấp để bàn ăn, bàn làm việc
+  - [x] cach-cam-hoa-binh-thap – Cách cắm hoa bình thấp để bàn ăn, bàn làm việc
   - [ ] hoa-sinh-nhat-tang-gi – Hoa sinh nhật tặng gì theo người nhận (mẹ, bạn, đồng nghiệp)
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 

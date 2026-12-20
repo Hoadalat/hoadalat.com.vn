@@ -83,5 +83,5 @@ A = dict(
         ('Báo Lâm Đồng – Mang hương sắc xứ ngàn hoa vào hồn Tết Việt (2/2026)', 'https://baolamdong.vn/mang-huong-sac-xu-ngan-hoa-vao-hon-tet-viet-423655.html'),
         ('Báo Lâm Đồng – Festival Hoa: không gian sáng tạo và kết nối (cắm hoa dùng ống nước thay xốp)', 'https://baolamdong.vn/festival-hoa-khong-gian-sang-tao-va-ket-noi-478366.html'),
     ],
-    related=[('Hoa Tết Đà Lạt 2027', '/hoa-tet-da-lat-2027/'), ('Hoa lay ơn Đà Lạt', '/hoa-lay-on-da-lat/'), ('Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn', '/cach-chon-hoa-tuoi-lau/')],
+    related=[('Hoa Tết Đà Lạt 2027', '/hoa-tet-da-lat-2027/'), ('Hoa lay ơn Đà Lạt', '/hoa-lay-on-da-lat/'), ('Cách chọn hoa tươi và chăm hoa cắt cành lâu tàn', '/cach-chon-hoa-tuoi-lau/'), ('Cách cắm hoa bình thấp', '/cach-cam-hoa-binh-thap/')],
 )
