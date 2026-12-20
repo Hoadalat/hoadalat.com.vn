@@ -112,5 +112,5 @@ A = dict(
         ('UC Agriculture and Natural Resources – Chrysanthemum care', 'https://ucanr.edu/media/273969'),
         ('ASPCA – Toxic and Non-Toxic Plants (Chrysanthemum)', 'https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants'),
     ],
-    related=[('Hoa cúc Đà Lạt', '/hoa-cuc-da-lat/'), ('Hoa chậu Đà Lạt', '/hoa-chau-da-lat/'), ('Hoa Tết Đà Lạt 2027', '/hoa-tet-da-lat-2027/')],
+    related=[('Hoa cúc Đà Lạt', '/hoa-cuc-da-lat/'), ('Hoa chậu Đà Lạt', '/hoa-chau-da-lat/'), ('Hoa Tết Đà Lạt 2027', '/hoa-tet-da-lat-2027/'), ('Mai địa thảo chậu chưng Tết', '/mai-dia-thao-chau-tet/')],
 )

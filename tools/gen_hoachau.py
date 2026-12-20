@@ -110,5 +110,5 @@ A = dict(
     ],
     related=[('Lan hồ điệp Đà Lạt', '/lan-ho-diep-da-lat/'),
              ('Hoa Tết Đà Lạt 2027', '/hoa-tet-da-lat-2027/'),
-             ('Hoa cúc Đà Lạt', '/hoa-cuc-da-lat/')],
+             ('Hoa cúc Đà Lạt', '/hoa-cuc-da-lat/'), ('Mai địa thảo chậu chưng Tết', '/mai-dia-thao-chau-tet/')],
 )

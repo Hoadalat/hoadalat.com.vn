@@ -80,5 +80,5 @@ A = dict(
         ('Báo Lâm Đồng – Nghề ươm sắc hoa trang trí ở Đà Lạt (12/2026)', 'https://baolamdong.vn/nghe-uom-sac-hoa-trang-tri-o-da-lat-477955.html'),
         ('ASPCA – Toxic and Non-Toxic Plants (Pansy)', 'https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants'),
     ],
-    related=[('Hoa chậu Đà Lạt', '/hoa-chau-da-lat/'), ('Hoa thạch thảo Đà Lạt', '/hoa-thach-thao-da-lat/'), ('Sen đá Đà Lạt', '/sen-da-da-lat/')],
+    related=[('Hoa chậu Đà Lạt', '/hoa-chau-da-lat/'), ('Hoa thạch thảo Đà Lạt', '/hoa-thach-thao-da-lat/'), ('Sen đá Đà Lạt', '/sen-da-da-lat/'), ('Mai địa thảo chậu chưng Tết', '/mai-dia-thao-chau-tet/')],
 )
