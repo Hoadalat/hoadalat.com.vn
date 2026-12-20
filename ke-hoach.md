@@ -61,7 +61,7 @@
   - [x] hoa-valentine-tang-gi – Valentine 14/2 tặng hoa gì: chọn hoa Đà Lạt, bảo quản bó hoa
   - [x] cach-cam-hoa-binh-thap – Cách cắm hoa bình thấp để bàn ăn, bàn làm việc
   - [x] hoa-sinh-nhat-tang-gi – Hoa sinh nhật tặng gì theo người nhận (mẹ, bạn, đồng nghiệp)
-  - [ ] hoa-bieu-tet-khach-hang – Hoa biếu Tết khách hàng, đối tác: chọn lan, giỏ hoa, lẵng hoa; lời chúc; giao trước Tết
+  - [x] hoa-bieu-tet-khach-hang – Hoa biếu Tết khách hàng, đối tác: chọn lan, giỏ hoa, lẵng hoa; lời chúc; giao trước Tết
   - [ ] cuc-hoa-mi-da-lat – Cúc họa mi Đà Lạt: mùa hoa, chọn bó, cắm và giữ bền
   - [ ] hoa-tham-nguoi-om – Chọn hoa thăm người ốm: loài, màu, kích cỡ, những điều nên tránh
   - [ ] hoa-8-3-tang-gi – 8/3 tặng hoa gì: theo người nhận (mẹ, vợ, đồng nghiệp), đặt hoa, giữ hoa
