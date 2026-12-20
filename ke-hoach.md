@@ -58,9 +58,19 @@
   - [x] la-phu-cam-hoa-da-lat – Lá phụ cắm hoa Đà Lạt (lá bạc, dương xỉ, bạch đàn…)
   - [x] hoa-ban-tho-ngay-tet – Hoa bàn thờ ngày Tết: chọn loài, màu, cách cắm bình thờ bền qua mùng
   - [x] mai-dia-thao-chau-tet – Mai địa thảo chậu chưng Tết: chọn chậu, chăm sau Tết
-  - [ ] hoa-valentine-tang-gi – Valentine 14/2 tặng hoa gì: chọn hoa Đà Lạt, bảo quản bó hoa
+  - [x] hoa-valentine-tang-gi – Valentine 14/2 tặng hoa gì: chọn hoa Đà Lạt, bảo quản bó hoa
   - [x] cach-cam-hoa-binh-thap – Cách cắm hoa bình thấp để bàn ăn, bàn làm việc
-  - [ ] hoa-sinh-nhat-tang-gi – Hoa sinh nhật tặng gì theo người nhận (mẹ, bạn, đồng nghiệp)
+  - [x] hoa-sinh-nhat-tang-gi – Hoa sinh nhật tặng gì theo người nhận (mẹ, bạn, đồng nghiệp)
+  - [ ] hoa-bieu-tet-khach-hang – Hoa biếu Tết khách hàng, đối tác: chọn lan, giỏ hoa, lẵng hoa; lời chúc; giao trước Tết
+  - [ ] cuc-hoa-mi-da-lat – Cúc họa mi Đà Lạt: mùa hoa, chọn bó, cắm và giữ bền
+  - [ ] hoa-tham-nguoi-om – Chọn hoa thăm người ốm: loài, màu, kích cỡ, những điều nên tránh
+  - [ ] hoa-8-3-tang-gi – 8/3 tặng hoa gì: theo người nhận (mẹ, vợ, đồng nghiệp), đặt hoa, giữ hoa
+  - [ ] hoa-phi-yen-da-lat – Hoa phi yến (delphinium) Đà Lạt
+  - [ ] lan-hai-da-lat – Lan hài Đà Lạt: chọn chậu, chăm, lưu ý
+  - [ ] hoa-khai-truong – Hoa chúc mừng khai trương: kệ hoa, lẵng, chậu; màu và loài hợp
+  - [ ] hoa-chia-buon – Hoa chia buồn, viếng: chọn loài, màu, kiểu kệ, lời ghi băng
+  - [ ] cach-lam-hoa-kho-tai-nha – Cách làm hoa khô tại nhà từ hoa Đà Lạt (treo, ép, sấy hạt hút ẩm)
+  - [ ] hoa-tot-nghiep – Hoa tặng tốt nghiệp: chọn bó, màu, hoa bền khi chụp ảnh
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
 ## Giao diện (từ 19/12/2026)
@@ -74,8 +84,7 @@
 - Bài phải dài, kỹ, không quá ngắn: tối thiểu khoảng 1.800–2.000 từ nội dung, bài trụ/theo mùa 2.500+ (đếm chữ trong <main>), có bảng so sánh, mục lục, hỏi đáp 6 câu, nguồn đầy đủ.
 
 ## Việc chờ anh Tuấn
-- Email riêng cho dự án → tài khoản GitHub riêng → repo + Cloudflare Pages.
-- Đổi nameserver tên miền sang Cloudflare (iNET), tắt DNSSEC.
+- Instagram cho HDL chưa có: cần anh tự tạo tài khoản (em không nhập mật khẩu được); tạo xong thì liên kết với Trang Facebook hoadalat.com.vn.
 
 ## Đã làm
 - 13/12/2026: web chạy hoadalat.com.vn (Cloudflare Pages, www→root 301, Always HTTPS), Search Console đã xác minh + gửi sitemap. Lịch viết bài tự động 14:34 hằng ngày.
