@@ -56,7 +56,7 @@
   - [x] hoa-cuoi-da-lat – Chọn hoa cưới bằng hoa Đà Lạt (hoa cầm tay, hoa trang trí)
   - [x] y-nghia-mau-hoa – Ý nghĩa màu hoa khi tặng (tránh nhầm, theo dịp)
   - [x] la-phu-cam-hoa-da-lat – Lá phụ cắm hoa Đà Lạt (lá bạc, dương xỉ, bạch đàn…)
-  - [ ] hoa-ban-tho-ngay-tet – Hoa bàn thờ ngày Tết: chọn loài, màu, cách cắm bình thờ bền qua mùng
+  - [x] hoa-ban-tho-ngay-tet – Hoa bàn thờ ngày Tết: chọn loài, màu, cách cắm bình thờ bền qua mùng
   - [ ] mai-dia-thao-chau-tet – Mai địa thảo chậu chưng Tết: chọn chậu, chăm sau Tết
   - [ ] hoa-valentine-tang-gi – Valentine 14/2 tặng hoa gì: chọn hoa Đà Lạt, bảo quản bó hoa
   - [ ] cach-cam-hoa-binh-thap – Cách cắm hoa bình thấp để bàn ăn, bàn làm việc

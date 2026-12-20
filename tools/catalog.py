@@ -52,6 +52,7 @@ C = {
     'lich-hoa-da-lat-theo-thang': ('Lịch hoa 12 tháng', '', 'calendar', '#c2385f', '#e2b340', 'mua'),
     'mua-hoa-da-lat-si': ('Mua hoa sỉ', '', 'cart', '#c2385f', '#e2b340', 'mua'),
     'cho-hoa-da-lat': ('Chợ hoa Đà Lạt', '', 'basket', '#c2385f', '#e2b340', 'mua'),
+    'hoa-ban-tho-ngay-tet': ('Hoa bàn thờ Tết', '', 'vase', '#e9b93a', '#d8324a', 'cam-nang'),
     'lang-hoa-da-lat': ('Làng hoa', '', 'pin', '#c2385f', '#e2b340', 'mua'),
 }
 
