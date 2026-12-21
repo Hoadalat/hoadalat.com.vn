@@ -59,6 +59,7 @@ C = {
     'hoa-sinh-nhat-tang-gi': ('Hoa sinh nhật', '', 'bouquet', '#ee7a3c', '#e46a8f', 'cam-nang'),
     'lang-hoa-da-lat': ('Làng hoa', '', 'pin', '#c2385f', '#e2b340', 'mua'),
     'hoa-bieu-tet-khach-hang': ('Hoa biếu Tết', '', 'orchid', '#d8324a', '#e9b93a', 'cam-nang'),
+    'cuc-hoa-mi-da-lat': ('Cúc họa mi', '', 'aster', '#e6dfcc', '#f0c93a', 'hoa'),
 }
 
 
