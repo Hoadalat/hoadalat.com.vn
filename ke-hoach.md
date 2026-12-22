@@ -73,6 +73,10 @@
   - [ ] hoa-tot-nghiep – Hoa tặng tốt nghiệp: chọn bó, màu, hoa bền khi chụp ảnh
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
+## Lịch tự động (anh chốt 21/12/2026: gom vào 19:00–20:00, mỗi việc 1 lần/ngày để tiết kiệm token)
+- 19:01 viết 1 bài hoadalat.com.vn (chạy trên máy chủ, không cần máy anh).
+- 19:09 vòng Chrome LaDo Travel → nhắn anh đổi hồ sơ Chrome; 19:39 đăng Facebook web hoa (hai lịch này cần máy anh mở Chrome).
+
 ## Giao diện (từ 19/12/2026)
 - Trang chủ dựng bằng `python3 tools/home.py` (tự đọc mọi bài trong site/, KHÔNG cần sửa sites/hoadalat.json nữa). Lệnh cũ `tools/build.py sites/hoadalat.json` cũng tự gọi home.py.
 - Bài mới: thêm 1 dòng vào `tools/catalog.py` (slug: tên ngắn, tên khoa học, kiểu hình minh họa trong tools/flora.py, 2 màu, nhóm) để có hình minh họa và vào đúng nhóm; rồi chạy build_article như cũ, sau đó `python3 tools/home.py`.
@@ -87,15 +91,15 @@
 - Instagram cho HDL chưa có: cần anh tự tạo tài khoản (em không nhập mật khẩu được); tạo xong thì liên kết với Trang Facebook hoadalat.com.vn.
 
 ## Đã làm
-- 13/12/2026: web chạy hoadalat.com.vn (Cloudflare Pages, www→root 301, Always HTTPS), Search Console đã xác minh + gửi sitemap. Lịch viết bài tự động 14:34 hằng ngày.
+- 13/12/2026: web chạy hoadalat.com.vn (Cloudflare Pages, www→root 301, Always HTTPS), Search Console đã xác minh + gửi sitemap.
 - 19/12/2026: Bing Webmaster Tools đã nhập từ Search Console (tài khoản Google hoadalatdlfw), gửi sitemap.xml + feed.xml, gửi tay 37 URL. Có RSS site/feed.xml (tự tạo khi chạy home.py).
 - Cloudflare Hoadalat có thành viên tuangreencloud@gmail.com (quản trị) – xóa khi bàn giao web.
-- Cách viết bài: tạo tools/gen_<ten>.py theo mẫu tools/gen_hoatet2027.py (dùng tools/article.py: build_article, refresh_sitemap, check_links). Trang chủ: sửa sites/hoadalat.json mục bai-viet, build ra /tmp rồi chỉ copy index.html sang site/.
+- Cách viết bài: tạo tools/gen_<ten>.py theo mẫu (mới nhất tools/gen_lanhai.py), dùng tools/article.py (build_article, refresh_sitemap, check_links); trang chủ dựng bằng tools/home.py (xem mục Giao diện).
 - Anh Tuấn yêu cầu (13/12/2026): KHÔNG viết, không nhắc chủ đề nhãn hiệu chứng nhận "Hoa Đà Lạt" trên web (không bài riêng, không câu hỏi đáp, không mẹo kiểm tra nhãn).
 - Bản tiếng Anh (chốt 13/12/2026): CHƯA làm. Khi có ~20–30 bài tiếng Việt và có lượt xem Google (2–3 tháng), chỉ làm 3–5 trang tiếng Anh nhắm khách mua sỉ/nhập khẩu (Da Lat flower wholesalers, cut flowers by season, packing & shipping). Khách du lịch nước ngoài đã có LaDo Travel (en/ko).
 
 ## Facebook – Trang "Cẩm nang Hoa Đà Lạt - hoadalat.com.vn" (facebook.com/hoadalat.com.vn)
-Lịch tự động đăng 1 bài/ngày (19:47). Mỗi bài web chỉ chia sẻ 1 lần; thêm dòng vào danh sách dưới sau khi đăng.
+Lịch tự động đăng 1 bài/ngày (19:39, cần máy anh mở Chrome hồ sơ web hoa). Mỗi bài web chỉ chia sẻ 1 lần; thêm dòng vào danh sách dưới sau khi đăng.
 - [x] festival-hoa-da-lat-2026 (19/12/2026)
 - [x] hoa-tet-da-lat-2027 (20/12/2026)
 - [x] hoa-ban-tho-ngay-tet (21/12/2026)
