@@ -60,6 +60,7 @@ C = {
     'lang-hoa-da-lat': ('Làng hoa', '', 'pin', '#c2385f', '#e2b340', 'mua'),
     'hoa-bieu-tet-khach-hang': ('Hoa biếu Tết', '', 'orchid', '#d8324a', '#e9b93a', 'cam-nang'),
     'cuc-hoa-mi-da-lat': ('Cúc họa mi', '', 'aster', '#e6dfcc', '#f0c93a', 'hoa'),
+    'lan-hai-da-lat': ('Lan hài', 'Paphiopedilum', 'orchid', '#9a3b4f', '#d8c77a', 'lan'),
 }
 
 
