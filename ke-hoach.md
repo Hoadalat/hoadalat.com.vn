@@ -67,7 +67,7 @@
   - [ ] hoa-8-3-tang-gi – 8/3 tặng hoa gì: theo người nhận (mẹ, vợ, đồng nghiệp), đặt hoa, giữ hoa
   - [ ] hoa-phi-yen-da-lat – Hoa phi yến (delphinium) Đà Lạt
   - [x] lan-hai-da-lat – Lan hài Đà Lạt: chọn chậu, chăm, lưu ý
-  - [ ] hoa-khai-truong – Hoa chúc mừng khai trương: kệ hoa, lẵng, chậu; màu và loài hợp
+  - [x] hoa-khai-truong – Hoa chúc mừng khai trương: kệ hoa, lẵng, chậu; màu và loài hợp
   - [ ] hoa-chia-buon – Hoa chia buồn, viếng: chọn loài, màu, kiểu kệ, lời ghi băng
   - [ ] cach-lam-hoa-kho-tai-nha – Cách làm hoa khô tại nhà từ hoa Đà Lạt (treo, ép, sấy hạt hút ẩm)
   - [ ] hoa-tot-nghiep – Hoa tặng tốt nghiệp: chọn bó, màu, hoa bền khi chụp ảnh

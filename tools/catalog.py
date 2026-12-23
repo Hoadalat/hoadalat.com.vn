@@ -61,6 +61,7 @@ C = {
     'hoa-bieu-tet-khach-hang': ('Hoa biếu Tết', '', 'orchid', '#d8324a', '#e9b93a', 'cam-nang'),
     'cuc-hoa-mi-da-lat': ('Cúc họa mi', '', 'aster', '#e6dfcc', '#f0c93a', 'hoa'),
     'lan-hai-da-lat': ('Lan hài', 'Paphiopedilum', 'orchid', '#9a3b4f', '#d8c77a', 'lan'),
+    'hoa-khai-truong': ('Hoa khai trương', '', 'basket', '#d8324a', '#e2b340', 'cam-nang'),
 }
 
 
