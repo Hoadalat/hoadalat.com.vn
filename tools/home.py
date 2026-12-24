@@ -104,6 +104,8 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 .item p{margin:0;color:var(--muted);font-size:.9rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .item:hover h3{color:var(--accent)}
 .item[hidden]{display:none}
+.item time{font-size:.82rem;color:var(--muted)}
+.newtop{margin:16px 0 0;font-size:.98rem}.newtop b{background:var(--accent);color:#fff;font-weight:600;font-size:.82rem;border-radius:999px;padding:4px 10px;margin-right:6px}
 @media (max-width:960px){.lib{grid-template-columns:repeat(2,1fr)}}@media (max-width:620px){.lib{grid-template-columns:1fr}}
 /* lịch */
 .months{display:grid;grid-template-columns:repeat(12,minmax(92px,1fr));overflow-x:auto;border-top:1.5px solid var(--ink)}
@@ -280,6 +282,17 @@ def head(title, desc, url, ogtype='website', extra='', image=None, robots='index
 <link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>{extra}'''
 
 
+def newest(arts, n=6):
+    """n bài mới nhất [(ngày, slug)] theo article:published_time – dùng cho mục "Bài mới" đầu trang chủ."""
+    items = []
+    for s in arts:
+        p = open(os.path.join(ROOT, s, 'index.html'), encoding='utf-8').read()
+        m = re.search(r'article:published_time" content="([0-9-]+)', p)
+        if m and s in C:
+            items.append((m.group(1), s))
+    return sorted(items, reverse=True)[:n]
+
+
 def feed(arts):
     """site/feed.xml – RSS 20 bài mới nhất (ngày đăng lấy từ article:published_time), ảnh ghim dọc nếu có."""
     import datetime
@@ -319,6 +332,10 @@ def home():
             chips += '<a class="chip" href="%s" style="border-color:var(--ink)">%s</a>' % (extra[1], e(extra[0]))
         occ += '<div><h3>%s</h3><div>%s</div><p>%s</p></div>' % (e(name), chips, e(note))
     rules = ''.join('<div>%s<div><h3>%s</h3><p>%s</p></div></div>' % (rule_svg(k), e(t), e(x)) for k, t, x in RULES)
+    new = newest(arts)
+    new_html = ''.join('<a class="item" href="/%s/"><span class="th">%s</span><span><time datetime="%s">%s</time><h3>%s</h3><p>%s</p></span></a>' % (
+        s, fig(s), d, '/'.join(reversed(d.split('-'))), e(arts[s][0]), e(arts[s][1])) for d, s in new)
+    new_top = '<p class="newtop"><b>Bài mới</b> <a href="/%s/">%s</a></p>' % (new[0][1], e(arts[new[0][1]][0].split(':')[0])) if new else ''
     order = ['mua', 'hoa', 'lan', 'chau', 'cam-nang']
     lib = ''.join('<a class="item" href="/%s/" data-g="%s"><span class="th">%s</span><span><h3>%s</h3><p>%s</p></span></a>' % (
         s, C[s][5], fig(s), e(arts[s][0]), e(arts[s][1])) for g in order for s in C if C[s][5] == g and s in arts)
@@ -354,6 +371,7 @@ def home():
 <form class="search" role="search" onsubmit="return false">{SEARCH_ICON}<label class="skip" for="q">Tìm loài hoa hoặc bài viết</label>
 <input id="q" type="search" autocomplete="off" placeholder="Tìm hoa: hồng, lan hồ điệp, cắm bình…" aria-controls="kq"><ul class="results" id="kq"></ul></form>
 <div class="quick">{''.join('<a class="chip" href="%s">%s</a>' % (h, e(t)) for t, h in quick)}</div>
+{new_top}
 </div>
 <div class="wall" aria-label="Các loài hoa Đà Lạt">{wall_html}</div>
 </div></section>
@@ -362,6 +380,11 @@ def home():
 <a href="/festival-hoa-da-lat-2026/"><b>Festival Hoa Đà Lạt 2026</b><span>Khai mạc tối 20/12 – các không gian hoa mở đến 3/1/2027</span></a>
 <a href="/hoa-tet-da-lat-2027/"><b>Hoa Tết Bính Ngọ… Đinh Mùi 2027</b><span id="tet">Tết Nguyên đán: thứ Bảy 6/2/2027</span></a>
 <a href="/cho-hoa-da-lat/"><b>Phiên chợ Rau – Hoa</b><span>24/12/2026 – 3/1/2027, quảng trường Lâm Viên</span></a>
+</div></section>
+
+<section id="bai-moi" style="padding-bottom:0"><div class="wrap">
+<div class="secthead"><h2>Bài mới</h2><a href="#thu-vien">Xem tất cả bài</a></div>
+<div class="lib">{new_html}</div>
 </div></section>
 
 <section id="theo-dip"><div class="wrap">
@@ -423,7 +446,7 @@ if(!kq.children.length)kq.innerHTML='<li style="padding:8px 12px;color:#4e6357">
 q.addEventListener('keydown',function(ev){{if(ev.key==='Enter'){{var f=kq.querySelector('a');if(f)location.href=f.getAttribute('href');}}if(ev.key==='Escape')kq.innerHTML='';}});
 document.querySelectorAll('.tabs button').forEach(function(b){{b.onclick=function(){{
 document.querySelectorAll('.tabs button').forEach(function(x){{x.setAttribute('aria-pressed',x===b)}});
-var g=b.dataset.g;document.querySelectorAll('.item').forEach(function(it){{it.hidden=g&&it.dataset.g!==g}});}}}});
+var g=b.dataset.g;document.querySelectorAll('.item[data-g]').forEach(function(it){{it.hidden=g&&it.dataset.g!==g}});}}}});
 var m=new Date().getMonth()+1,c=document.querySelector('.months [data-m="'+m+'"]');if(c)c.className='now';
 var d=Math.ceil((new Date(2027,1,6)-new Date())/864e5),t=document.getElementById('tet');if(t&&d>0)t.textContent='Còn '+d+' ngày đến Tết Nguyên đán (6/2/2027)';
 }})();

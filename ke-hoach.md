@@ -79,6 +79,7 @@
 
 ## Giao diện (từ 19/12/2026)
 - Trang chủ dựng bằng `python3 tools/home.py` (tự đọc mọi bài trong site/, KHÔNG cần sửa sites/hoadalat.json nữa). Lệnh cũ `tools/build.py sites/hoadalat.json` cũng tự gọi home.py.
+- Mục "Bài mới" (6 bài mới nhất) và dòng "Bài mới" dưới ô tìm kiếm trên trang chủ: home.py tự lấy theo ngày đăng, không cần sửa tay (24/12/2026).
 - Bài mới: thêm 1 dòng vào `tools/catalog.py` (slug: tên ngắn, tên khoa học, kiểu hình minh họa trong tools/flora.py, 2 màu, nhóm) để có hình minh họa và vào đúng nhóm; rồi chạy build_article như cũ, sau đó `python3 tools/home.py`.
 - Ảnh chia sẻ riêng từng bài: `python3 tools/og.py <slug>` (ghi site/og/<slug>.png) TRƯỚC khi build_article để thẻ og:image trỏ đúng ảnh; cần playwright (`pip install --break-system-packages playwright && python3 -m playwright install chromium` nếu máy chưa có Chrome).
 - Ảnh ghim Pinterest dọc 1000x1500: `python3 tools/pin.py` (ghi site/pin/<slug>.png cho bài còn thiếu). Pinterest: tài khoản @hoadalatcomvn, 4 bảng (Hoa cắt cành Đà Lạt; Lan, hoa chậu & hoa khô Đà Lạt; Cách chọn, chăm & cắm hoa; Mùa hoa & chợ hoa Đà Lạt). 36 bài đầu đã lên lịch ghim 20/12/2026 – 6/1/2027.
