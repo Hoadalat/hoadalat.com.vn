@@ -63,7 +63,7 @@
   - [x] hoa-sinh-nhat-tang-gi – Hoa sinh nhật tặng gì theo người nhận (mẹ, bạn, đồng nghiệp)
   - [x] hoa-bieu-tet-khach-hang – Hoa biếu Tết khách hàng, đối tác: chọn lan, giỏ hoa, lẵng hoa; lời chúc; giao trước Tết
   - [x] cuc-hoa-mi-da-lat – Cúc họa mi Đà Lạt: mùa hoa, chọn bó, cắm và giữ bền
-  - [ ] hoa-tham-nguoi-om – Chọn hoa thăm người ốm: loài, màu, kích cỡ, những điều nên tránh
+  - [x] hoa-tham-nguoi-om – Chọn hoa thăm người ốm: loài, màu, kích cỡ, những điều nên tránh
   - [ ] hoa-8-3-tang-gi – 8/3 tặng hoa gì: theo người nhận (mẹ, vợ, đồng nghiệp), đặt hoa, giữ hoa
   - [ ] hoa-phi-yen-da-lat – Hoa phi yến (delphinium) Đà Lạt
   - [x] lan-hai-da-lat – Lan hài Đà Lạt: chọn chậu, chăm, lưu ý
