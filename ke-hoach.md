@@ -107,6 +107,7 @@ Lịch tự động đăng 1 bài/ngày (19:39, cần máy anh mở Chrome hồ 
 - [x] lan-hai-da-lat (22/12/2026)
 - [x] cach-cam-binh-hoa-tet (23/12/2026)
 - [x] mai-dia-thao-chau-tet (24/12/2026)
+- [x] hoa-bieu-tet-khach-hang (25/12/2026)
 
 ## TikTok @hoadalat.com.vn
 - [x] festival-hoa-da-lat-2026 (đăng 19/12/2026)
