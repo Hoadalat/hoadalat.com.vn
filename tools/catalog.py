@@ -63,6 +63,7 @@ C = {
     'lan-hai-da-lat': ('Lan hài', 'Paphiopedilum', 'orchid', '#9a3b4f', '#d8c77a', 'lan'),
     'hoa-khai-truong': ('Hoa khai trương', '', 'basket', '#d8324a', '#e2b340', 'cam-nang'),
     'hoa-tham-nguoi-om': ('Hoa thăm người ốm', '', 'bouquet', '#f0b04a', '#8fbf9a', 'cam-nang'),
+    'hoa-8-3-tang-gi': ('Hoa 8/3', '', 'carnation', '#e2507a', '#f6c36a', 'cam-nang'),
 }
 
 
