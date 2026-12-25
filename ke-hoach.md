@@ -94,6 +94,7 @@
 ## Đã làm
 - 13/12/2026: web chạy hoadalat.com.vn (Cloudflare Pages, www→root 301, Always HTTPS), Search Console đã xác minh + gửi sitemap.
 - 19/12/2026: Bing Webmaster Tools đã nhập từ Search Console (tài khoản Google hoadalatdlfw), gửi sitemap.xml + feed.xml, gửi tay 37 URL. Có RSS site/feed.xml (tự tạo khi chạy home.py).
+- 25/12/2026: Bing đọc sitemap (51 link) + feed thành công ngày 23/12, 0 lỗi; vẫn 0 lượt hiển thị. Trang chủ báo "Discovered but not crawled" → đã bấm Request indexing; gửi tay thêm 11 bài viết từ 20/12. Kiểm tra lại khoảng 1/1/2027. Naver: bỏ qua (web chỉ tiếng Việt).
 - Cloudflare Hoadalat có thành viên tuangreencloud@gmail.com (quản trị) – xóa khi bàn giao web.
 - Cách viết bài: tạo tools/gen_<ten>.py theo mẫu (mới nhất tools/gen_lanhai.py), dùng tools/article.py (build_article, refresh_sitemap, check_links); trang chủ dựng bằng tools/home.py (xem mục Giao diện).
 - Anh Tuấn yêu cầu (13/12/2026): KHÔNG viết, không nhắc chủ đề nhãn hiệu chứng nhận "Hoa Đà Lạt" trên web (không bài riêng, không câu hỏi đáp, không mẹo kiểm tra nhãn).
