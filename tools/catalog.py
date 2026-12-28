@@ -66,6 +66,7 @@ C = {
     'hoa-8-3-tang-gi': ('Hoa 8/3', '', 'carnation', '#e2507a', '#f6c36a', 'cam-nang'),
     'hoa-phi-yen-da-lat': ('Phi yến', 'Delphinium', 'spike', '#4a6fc2', '#b9c8ee', 'hoa'),
     'hoa-chia-buon': ('Hoa chia buồn', '', 'chrys', '#ece8dc', '#9b8cc4', 'cam-nang'),
+    'cach-lam-hoa-kho-tai-nha': ('Làm hoa khô', '', 'strawflower', '#d99a4e', '#9b7bb8', 'cam-nang'),
 }
 
 
