@@ -70,7 +70,12 @@
   - [x] hoa-khai-truong – Hoa chúc mừng khai trương: kệ hoa, lẵng, chậu; màu và loài hợp
   - [x] hoa-chia-buon – Hoa chia buồn, viếng: chọn loài, màu, kiểu kệ, lời ghi băng
   - [x] cach-lam-hoa-kho-tai-nha – Cách làm hoa khô tại nhà từ hoa Đà Lạt (treo, ép, sấy hạt hút ẩm)
-  - [ ] hoa-tot-nghiep – Hoa tặng tốt nghiệp: chọn bó, màu, hoa bền khi chụp ảnh
+  - [x] hoa-tot-nghiep – Hoa tặng tốt nghiệp: chọn bó, màu, hoa bền khi chụp ảnh
+  - [ ] van-tho-chau-tet – Cúc vạn thọ chậu chưng Tết: chọn chậu, chăm, giữ hoa qua mùng
+  - [ ] cach-bo-hoa-tai-nha – Cách tự bó hoa tại nhà: bó tròn, bó một cành, gói giấy, giữ nước gốc
+  - [ ] cuc-calimero-chau – Cúc calimero chậu: chọn chậu, tưới, ánh sáng, lưu ý
+  - [ ] hoa-tang-me – Hoa tặng mẹ (sinh nhật, 8/3, Vu Lan): loài, màu, bó hay chậu
+  - [ ] hoa-tang-thay-co – Hoa tặng thầy cô (20/11, ra trường): loài, cỡ bó, lời chúc
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
 
 ## Lịch tự động (anh chốt 21/12/2026: gom vào 19:00–20:00, mỗi việc 1 lần/ngày để tiết kiệm token)
