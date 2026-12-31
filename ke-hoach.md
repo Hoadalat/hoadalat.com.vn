@@ -73,7 +73,7 @@
   - [x] hoa-tot-nghiep – Hoa tặng tốt nghiệp: chọn bó, màu, hoa bền khi chụp ảnh
   - [x] van-tho-chau-tet – Cúc vạn thọ chậu chưng Tết: chọn chậu, chăm, giữ hoa qua mùng
   - [ ] cach-bo-hoa-tai-nha – Cách tự bó hoa tại nhà: bó tròn, bó một cành, gói giấy, giữ nước gốc
-  - [ ] cuc-calimero-chau – Cúc calimero chậu: chọn chậu, tưới, ánh sáng, lưu ý
+  - [x] cuc-calimero-chau – Cúc calimero chậu: chọn chậu, tưới, ánh sáng, lưu ý
   - [ ] hoa-tang-me – Hoa tặng mẹ (sinh nhật, 8/3, Vu Lan): loài, màu, bó hay chậu
   - [ ] hoa-tang-thay-co – Hoa tặng thầy cô (20/11, ra trường): loài, cỡ bó, lời chúc
 - Liên kết qua lại với ladotravel.com (làng hoa, Festival Hoa).
