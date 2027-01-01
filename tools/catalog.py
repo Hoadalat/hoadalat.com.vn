@@ -69,6 +69,7 @@ C = {
     'cach-lam-hoa-kho-tai-nha': ('Làm hoa khô', '', 'strawflower', '#d99a4e', '#9b7bb8', 'cam-nang'),
     'van-tho-chau-tet': ('Cúc vạn thọ', 'Tagetes', 'chrys', '#f39a1e', '#f6c84a', 'chau'),
     'cuc-calimero-chau': ('Cúc calimero', 'Chrysanthemum', 'chrys', '#e8739a', '#f7d36b', 'chau'),
+    'cach-bo-hoa-tai-nha': ('Tự bó hoa', '', 'bouquet', '#e46a8f', '#f0d36a', 'cam-nang'),
     'hoa-tot-nghiep': ('Hoa tốt nghiệp', '', 'sunflower', '#f2b632', '#7a4a1e', 'cam-nang'),
 }
 
